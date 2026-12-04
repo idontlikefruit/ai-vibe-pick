@@ -1,25 +1,19 @@
 # GitHub Trending 今日热榜产品分析
 
-> 采集：2026-12-04 ｜ 项目：16 ｜ AI 相关：14（88%）
+> 采集：2026-12-05 ｜ 项目：10 ｜ AI 相关：6（60%）
 
 | # | 项目 | 今日⭐ | 总⭐ | 语言 | AI | tags |
 | :--: | :--- | ---: | ---: | :--- | :--: | :--- |
-| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | +1,418 | 34,409 | Python | 是 | Python, ai-security, anthropic, application-security, bug-bounty |
-| 2 | [obra/superpowers](https://github.com/obra/superpowers) | +906 | 332,234 | Shell | 是 | Shell, ai, brainstorming, coding, obra |
-| 3 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | +588 | 70,517 | Python | 是 | Python |
-| 4 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | +512 | 75,270 | Python | 是 | Python, artificial-intelligence, large-language-model |
-| 5 | [cursor/plugins](https://github.com/cursor/plugins) | +287 | 21,359 | TypeScript | 否 | TypeScript |
-| 6 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | +969 | 216,222 | TypeScript | 是 | TypeScript, ai, ai-agents, ai-crawler, ai-scraping |
-| 7 | [nginx/nginx](https://github.com/nginx/nginx) | +119 | 34,348 | C | 是 | C, content-cache, http, http2, http3 |
-| 8 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | +128 | 13,736 | C++ | 是 | C++, ai, computer-vision, deep-learning, deploy-ai |
-| 9 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | +761 | 78,552 | HTML | 是 | HTML, agent-skills, claude-code, codex, data-visualization |
-| 10 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | +687 | 80,203 | Python | 是 | Python, agent-skills, artificial-intelligence, automation, bot |
-| 11 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | +493 | 16,102 | TypeScript | 是 | TypeScript |
-| 12 | [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | +399 | 10,943 | Shell | 是 | Shell, accessibility, ai-agents, android, app-review-guidelines |
-| 13 | [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) | +366 | 18,010 | Python | 是 | Python, alerting, ci-cd, cli, datadog |
-| 14 | [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | +448 | 82,128 | TypeScript | 是 | TypeScript, app, crdt, editor, electron |
-| 15 | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | +834 | 24,239 | Python | 否 | Python, async, asyncio, bittorent, bt |
-| 16 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | +702 | 21,552 | Python | 是 | Python, ai-agent, ai-video-editor, claude-code, content-repurposing |
+| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | +946 | 339,503 | Shell | 是 | Shell |
+| 2 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | +47 | 91,012 | C++ | 否 | C++, bitcoin, c-plus-plus, cryptocurrency, cryptography |
+| 3 | [thesysdev/openui](https://github.com/thesysdev/openui) | +222 | 17,153 | TypeScript | 是 | TypeScript, ag-ui, agent, agents, ai |
+| 4 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | +291 | 20,392 | Python | 否 | Python |
+| 5 | [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao) | +58 | 21,300 | 未标注 | 否 | awesome-list, brasil, ciencia-da-computacao, computer-science, curriculo |
+| 6 | [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) | +134 | 3,059 | Kotlin | 是 | Kotlin, android, containerization, docker, droidspaces |
+| 7 | [Infisical/infisical](https://github.com/Infisical/infisical) | +102 | 31,331 | TypeScript | 是 | TypeScript, acme, agents, ai-agents, certificate-management |
+| 8 | [cursor/plugins](https://github.com/cursor/plugins) | +279 | 21,644 | TypeScript | 否 | TypeScript |
+| 9 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | +156 | 60,589 | TypeScript | 是 | TypeScript, browser, chrome, chrome-devtools, debugging |
+| 10 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | +212 | 125,073 | TypeScript | 是 | TypeScript, agent, finance, llm, multiagent |
 
 ## 新热点
 
