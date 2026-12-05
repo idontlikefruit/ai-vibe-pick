@@ -1,19 +1,23 @@
 # GitHub Trending 今日热榜产品分析
 
-> 采集：2026-12-05 ｜ 项目：10 ｜ AI 相关：6（60%）
+> 采集：2026-12-06 ｜ 项目：14 ｜ AI 相关：12（86%）
 
 | # | 项目 | 今日⭐ | 总⭐ | 语言 | AI | tags |
 | :--: | :--- | ---: | ---: | :--- | :--: | :--- |
-| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | +946 | 339,503 | Shell | 是 | Shell |
-| 2 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | +47 | 91,012 | C++ | 否 | C++, bitcoin, c-plus-plus, cryptocurrency, cryptography |
-| 3 | [thesysdev/openui](https://github.com/thesysdev/openui) | +222 | 17,153 | TypeScript | 是 | TypeScript, ag-ui, agent, agents, ai |
-| 4 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | +291 | 20,392 | Python | 否 | Python |
-| 5 | [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao) | +58 | 21,300 | 未标注 | 否 | awesome-list, brasil, ciencia-da-computacao, computer-science, curriculo |
-| 6 | [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) | +134 | 3,059 | Kotlin | 是 | Kotlin, android, containerization, docker, droidspaces |
-| 7 | [Infisical/infisical](https://github.com/Infisical/infisical) | +102 | 31,331 | TypeScript | 是 | TypeScript, acme, agents, ai-agents, certificate-management |
-| 8 | [cursor/plugins](https://github.com/cursor/plugins) | +279 | 21,644 | TypeScript | 否 | TypeScript |
-| 9 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | +156 | 60,589 | TypeScript | 是 | TypeScript, browser, chrome, chrome-devtools, debugging |
-| 10 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | +212 | 125,073 | TypeScript | 是 | TypeScript, agent, finance, llm, multiagent |
+| 1 | [Infisical/infisical](https://github.com/Infisical/infisical) | +513 | 31,941 | TypeScript | 是 | TypeScript, acme, agents, ai-agents, certificate-management |
+| 2 | [jundot/omlx](https://github.com/jundot/omlx) | +75 | 24,466 | Python | 是 | Python, apple-silicon, inference-server, llm, macos |
+| 3 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | +175 | 81,189 | Python | 是 | Python, agent, ai, chatgpt, deepseek |
+| 4 | [mattpocock/skills](https://github.com/mattpocock/skills) | +1,117 | 340,450 | Shell | 是 | Shell |
+| 5 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | +309 | 91,298 | C++ | 否 | C++, bitcoin, c-plus-plus, cryptocurrency, cryptography |
+| 6 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | +787 | 51,956 | C++ | 是 | C++ |
+| 7 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | +169 | 137,616 | C++ | 是 | C++, ggml |
+| 8 | [cursor/plugins](https://github.com/cursor/plugins) | +276 | 21,889 | TypeScript | 否 | TypeScript |
+| 9 | [thesysdev/openui](https://github.com/thesysdev/openui) | +969 | 18,173 | TypeScript | 是 | TypeScript, ag-ui, agent, agents, ai |
+| 10 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | +388 | 77,234 | Python | 是 | Python |
+| 11 | [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) | +36 | 2,386 | Python | 是 | Python |
+| 12 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | +346 | 60,965 | TypeScript | 是 | TypeScript, browser, chrome, chrome-devtools, debugging |
+| 13 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | +1,682 | 134,751 | 未标注 | 是 | awesome-list, design-md, design-system, design-tokens, figma |
+| 14 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | +156 | 3,252 | TypeScript | 是 | TypeScript, crm, crm-template, mcp-server, nextjs |
 
 ## 新热点
 
