@@ -1,5 +1,9 @@
 {
-  "date": "2026-12-06",
-  "added": [],
-  "removed": []
+  "date": "2026-12-07",
+  "added": [
+    "debpalash/VoiceStudio"
+  ],
+  "removed": [
+    "nodejs/node"
+  ]
 }
