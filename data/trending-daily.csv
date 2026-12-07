@@ -1,14 +1,17 @@
 rank,full_name,name,description,language,stars_today,total_stars,ai_related,tags,license,collected_at
-1,Niko1221/Strata,Strata,"Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",C++,1171,53736,是,C++,MIT,2026-12-07
-2,bitcoin/bitcoin,bitcoin,Bitcoin Core integration/staging tree,C++,276,91676,否,"C++, bitcoin, c-plus-plus, cryptocurrency, cryptography",MIT,2026-12-07
-3,andrewyng/openworker,openworker,,Python,498,21325,否,Python,MIT,2026-12-07
-4,jundot/omlx,omlx,LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar,Python,307,24744,是,"Python, apple-silicon, inference-server, llm, macos",Apache-2.0,2026-12-07
-5,jesdga95/basalt,basalt,Local inference engine optimized for NVIDIA Blackwell,C++,304,3388,是,C++,MIT,2026-12-07
-6,Infisical/infisical,infisical,"Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",TypeScript,702,32558,是,"TypeScript, acme, agents, ai-agents, certificate-management",NOASSERTION,2026-12-07
-7,ChromeDevTools/chrome-devtools-mcp,chrome-devtools-mcp,Chrome DevTools for coding agents,TypeScript,405,61324,是,"TypeScript, browser, chrome, chrome-devtools, debugging",Apache-2.0,2026-12-07
-8,debpalash/VoiceStudio,VoiceStudio,"VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",Python,736,124487,是,"Python, ai, audiobook, cuda, dubbing",AGPL-3.0,2026-12-07
-9,RinDig/icm-architect,icm-architect,"Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",Python,2810,7237,是,Python,MIT,2026-12-07
-10,unslothai/unsloth,unsloth,"Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",Python,476,81645,是,"Python, agent, ai, chatgpt, deepseek",Apache-2.0,2026-12-07
-11,thesysdev/openui,openui,The Open Standard for Generative UI,TypeScript,1055,19243,是,"TypeScript, ag-ui, agent, agents, ai",MIT,2026-12-07
-12,ArnasDon/wacrm,wacrm,"Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",TypeScript,357,3565,是,"TypeScript, crm, crm-template, mcp-server, nextjs",MIT,2026-12-07
-13,BitterSecurity/Decepticon,Decepticon,Autonomous Hacking Agent for Red Team,Python,73,7772,是,"Python, agent, ai, ai-penetration-testing, autonomous-exploit-testing",Apache-2.0,2026-12-07
+1,RinDig/icm-architect,icm-architect,"Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",Python,1292,8714,是,Python,MIT,2026-12-08
+2,Niko1221/Strata,Strata,"Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",C++,2847,56141,是,C++,MIT,2026-12-08
+3,bitcoin/bitcoin,bitcoin,Bitcoin Core integration/staging tree,C++,573,92050,否,"C++, bitcoin, c-plus-plus, cryptocurrency, cryptography",MIT,2026-12-08
+4,thesysdev/openui,openui,The Open Standard for Generative UI,TypeScript,1306,20534,是,"TypeScript, ag-ui, agent, agents, ai",MIT,2026-12-08
+5,Infisical/infisical,infisical,"Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",TypeScript,582,33054,是,"TypeScript, acme, agents, ai-agents, certificate-management",NOASSERTION,2026-12-08
+6,jesdga95/basalt,basalt,Local inference engine optimized for NVIDIA Blackwell,C++,622,3996,是,C++,MIT,2026-12-08
+7,magnitudedev/magnitude,magnitude,"Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",Rust,1026,11700,是,Rust,Apache-2.0,2026-12-08
+8,unslothai/unsloth,unsloth,"Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",Python,483,82105,是,"Python, agent, ai, chatgpt, deepseek",Apache-2.0,2026-12-08
+9,jundot/omlx,omlx,LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar,Python,305,25002,是,"Python, apple-silicon, inference-server, llm, macos",Apache-2.0,2026-12-08
+10,lukasz-madon/awesome-remote-job,awesome-remote-job,A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python,未标注,1076,54191,否,"awesome, awesome-list, list",NOASSERTION,2026-12-08
+11,flectar/mail,mail,"Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",Rust,268,2957,是,"Rust, android, caldav, calendar, contacts",AGPL-3.0,2026-12-08
+12,jackwener/OpenCLI,OpenCLI,Make Any Website into CLI & Use your logged-in browser by AI agent.,JavaScript,217,32171,是,"JavaScript, ai-agent, ai-agents, ai-tools, browser-automation",Apache-2.0,2026-12-08
+13,ChromeDevTools/chrome-devtools-mcp,chrome-devtools-mcp,Chrome DevTools for coding agents,TypeScript,432,61749,是,"TypeScript, browser, chrome, chrome-devtools, debugging",Apache-2.0,2026-12-08
+14,avelino/awesome-go,awesome-go,"A curated list of awesome Go frameworks, libraries and software",Go,210,198186,否,"Go, awesome, awesome-list, golang, golang-library",MIT,2026-12-08
+15,tt-a1i/archify,archify,"Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",JavaScript,713,105381,是,"JavaScript, agent-skills, ai-agents, architecture-diagram, claude-code",Apache-2.0,2026-12-08
+16,BitterSecurity/Decepticon,Decepticon,Autonomous Hacking Agent for Red Team,Python,751,8491,是,"Python, agent, ai, ai-penetration-testing, autonomous-exploit-testing",Apache-2.0,2026-12-08
