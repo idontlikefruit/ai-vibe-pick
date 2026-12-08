@@ -1,17 +1,22 @@
 rank,full_name,name,description,language,stars_today,total_stars,ai_related,tags,license,collected_at
-1,RinDig/icm-architect,icm-architect,"Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",Python,1292,8714,是,Python,MIT,2026-12-08
-2,Niko1221/Strata,Strata,"Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",C++,2847,56141,是,C++,MIT,2026-12-08
-3,bitcoin/bitcoin,bitcoin,Bitcoin Core integration/staging tree,C++,573,92050,否,"C++, bitcoin, c-plus-plus, cryptocurrency, cryptography",MIT,2026-12-08
-4,thesysdev/openui,openui,The Open Standard for Generative UI,TypeScript,1306,20534,是,"TypeScript, ag-ui, agent, agents, ai",MIT,2026-12-08
-5,Infisical/infisical,infisical,"Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",TypeScript,582,33054,是,"TypeScript, acme, agents, ai-agents, certificate-management",NOASSERTION,2026-12-08
-6,jesdga95/basalt,basalt,Local inference engine optimized for NVIDIA Blackwell,C++,622,3996,是,C++,MIT,2026-12-08
-7,magnitudedev/magnitude,magnitude,"Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",Rust,1026,11700,是,Rust,Apache-2.0,2026-12-08
-8,unslothai/unsloth,unsloth,"Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",Python,483,82105,是,"Python, agent, ai, chatgpt, deepseek",Apache-2.0,2026-12-08
-9,jundot/omlx,omlx,LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar,Python,305,25002,是,"Python, apple-silicon, inference-server, llm, macos",Apache-2.0,2026-12-08
-10,lukasz-madon/awesome-remote-job,awesome-remote-job,A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python,未标注,1076,54191,否,"awesome, awesome-list, list",NOASSERTION,2026-12-08
-11,flectar/mail,mail,"Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",Rust,268,2957,是,"Rust, android, caldav, calendar, contacts",AGPL-3.0,2026-12-08
-12,jackwener/OpenCLI,OpenCLI,Make Any Website into CLI & Use your logged-in browser by AI agent.,JavaScript,217,32171,是,"JavaScript, ai-agent, ai-agents, ai-tools, browser-automation",Apache-2.0,2026-12-08
-13,ChromeDevTools/chrome-devtools-mcp,chrome-devtools-mcp,Chrome DevTools for coding agents,TypeScript,432,61749,是,"TypeScript, browser, chrome, chrome-devtools, debugging",Apache-2.0,2026-12-08
-14,avelino/awesome-go,awesome-go,"A curated list of awesome Go frameworks, libraries and software",Go,210,198186,否,"Go, awesome, awesome-list, golang, golang-library",MIT,2026-12-08
-15,tt-a1i/archify,archify,"Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",JavaScript,713,105381,是,"JavaScript, agent-skills, ai-agents, architecture-diagram, claude-code",Apache-2.0,2026-12-08
-16,BitterSecurity/Decepticon,Decepticon,Autonomous Hacking Agent for Red Team,Python,751,8491,是,"Python, agent, ai, ai-penetration-testing, autonomous-exploit-testing",Apache-2.0,2026-12-08
+1,ChromeDevTools/chrome-devtools-mcp,chrome-devtools-mcp,Chrome DevTools for coding agents,TypeScript,400,62211,是,"TypeScript, browser, chrome, chrome-devtools, debugging",Apache-2.0,2026-12-09
+2,helm/helm,helm,The Kubernetes Package Manager,Go,60,30715,否,"Go, chart, charts, cncf, helm",Apache-2.0,2026-12-09
+3,RinDig/icm-architect,icm-architect,"Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",Python,1704,9994,是,Python,MIT,2026-12-09
+4,ruvnet/ruflo,ruflo,"🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",TypeScript,222,83381,是,"TypeScript, agent-memory, agent-orchestration, agentic-ai, agentic-workflow",MIT,2026-12-09
+5,prettier/prettier,prettier,Prettier is an opinionated code formatter.,JavaScript,17,52649,否,"JavaScript, angular, ast, css, flow",MIT,2026-12-09
+6,fluxcd/flux2,flux2,Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.,Go,58,8682,否,"Go, continuous-delivery, gitops, gitops-toolkit, helm",Apache-2.0,2026-12-09
+7,rohitg00/ai-engineering-from-scratch,ai-engineering-from-scratch,Learn AI Engineering! Learn it. Build it. Ship it for others.,Python,219,82363,是,"Python, agents, ai, ai-agents, ai-engineering",MIT,2026-12-09
+8,thesysdev/openui,openui,The Open Standard for Generative UI,TypeScript,1182,21503,是,"TypeScript, ag-ui, agent, agents, ai",MIT,2026-12-09
+9,elastic/elasticsearch,elasticsearch,"Free and Open Source, Distributed, RESTful Search Engine",Java,71,79082,否,"Java, elasticsearch, search-engine",NOASSERTION,2026-12-09
+10,nodejs/node,node,Node.js JavaScript runtime ✨🐢🚀✨,JavaScript,79,123737,否,"JavaScript, C++, 运行时",NOASSERTION,2026-12-09
+11,magnitudedev/magnitude,magnitude,"Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",Rust,1416,13014,是,Rust,Apache-2.0,2026-12-09
+12,BitterSecurity/Decepticon,Decepticon,Autonomous Hacking Agent for Red Team,Python,713,9182,是,"Python, agent, ai, ai-penetration-testing, autonomous-exploit-testing",Apache-2.0,2026-12-09
+13,unslothai/unsloth,unsloth,"Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",Python,464,82522,是,"Python, agent, ai, chatgpt, deepseek",Apache-2.0,2026-12-09
+14,rancher/rancher,rancher,Complete container management platform,Go,58,26199,是,"Go, cattle, containers, docker, kubernetes",Apache-2.0,2026-12-09
+15,goharbor/harbor,harbor,"Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",Go,22,30017,是,"Go, cloud-native, cncf, cncf-project, container",Apache-2.0,2026-12-09
+16,zeux/meshoptimizer,meshoptimizer,Mesh optimization library that makes meshes smaller and faster to render,C++,54,9300,否,"C++, compression, gltf, gpu, mesh-processing",MIT,2026-12-09
+17,jesdga95/basalt,basalt,Local inference engine optimized for NVIDIA Blackwell,C++,616,4575,是,C++,MIT,2026-12-09
+18,prometheus/prometheus,prometheus,The Prometheus monitoring system and time series database.,Go,42,68391,否,"Go, alerting, graphing, hacktoberfest, metrics",Apache-2.0,2026-12-09
+19,grafana/loki,loki,"Like Prometheus, but for logs.",Go,28,29509,否,"Go, cloudnative, grafana, hacktoberfest, logging",AGPL-3.0,2026-12-09
+20,jackwener/OpenCLI,OpenCLI,"Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",JavaScript,576,32748,是,"JavaScript, agent-browser, ai-agent, ai-agents, ai-tools",Apache-2.0,2026-12-09
+21,andrewyng/openworker,openworker,,Python,241,22158,否,Python,MIT,2026-12-09
