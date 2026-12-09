@@ -1,66 +1,66 @@
 # 合并去重：知名 AI 项目总表（57 个）
 
-> **采集日期**：2026-12-09 ｜ curated 36 + Top-100 AI 33，按 full_name 去重。
+> **采集日期**：2026-12-10 ｜ curated 36 + Top-100 AI 33，按 full_name 去重。
 > **结构化数据**：[`data/merged-ai-projects.csv`](../data/merged-ai-projects.csv)（含 tags 技术栈属性）
 
 ## 总表（按 Star 排序，含技术栈 tags）
 
 | # | 项目 | ⭐ Stars | 榜号 | 平台 | 主语言 | 技术栈 tags | 来源 |
 |---|------|---------|------|------|--------|------------|------|
-| 1 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 395,823 | 7 | AI 助手(跨平台) | TypeScript | TypeScript | top100 |
-| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | 342,182 | 12 | Agent Skills/配置 | Shell | Shell, Claude Code | top100 |
-| 3 | [obra/superpowers](https://github.com/obra/superpowers) | 334,538 | 14 | Agent Skills/配置 | Shell | Shell, Claude Code | top100 |
-| 4 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 318,660 | 15 | Agent Skills/配置 | JavaScript | JavaScript, Claude Code, Codex | top100 |
-| 5 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 269,057 | 19 | Agent | Python | Python | top100 |
-| 6 | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 239,247 | 23 | Agent Skills/配置 | 未标注 | 未标注, Claude Code | top100 |
-| 7 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 231,668 | 24 | CLI/TUI | TypeScript | TypeScript, Node.js | top100 |
-| 8 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 218,373 | 26 | API/云/自托管 | TypeScript | TypeScript, Next.js, Node.js | curated+top100 |
-| 9 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 213,543 | 28 | Web(自托管/云) | TypeScript | TypeScript, Vue 3, Vue Flow, PrimeVue, No… | curated+top100 |
-| 10 | [anthropics/skills](https://github.com/anthropics/skills) | 205,594 | 33 | Agent Skills/配置 | Python | Python, Claude | top100 |
-| 11 | [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | 201,443 | 35 | Library | C++ | C, Python | top100 |
-| 12 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | 200,293 | 36 | CLI/Library | Python | Python | top100 |
-| 13 | [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | 194,636 | 40 | Agent(实验) | Rust | Rust | top100 |
-| 14 | [ollama/ollama](https://github.com/ollama/ollama) | 189,639 | 43 | CLI/桌面/API | Go | Go, CLI, llama.cpp | curated+top100 |
-| 15 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188,374 | 44 | Web + CLI | Python | Python, Next.js, React, FastAPI, PostgreS… | curated+top100 |
-| 16 | [f/prompts.chat](https://github.com/f/prompts.chat) | 179,444 | 49 | 网站(可自托管) | MDX | HTML, ChatGPT | top100 |
-| 17 | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 173,545 | 52 | Agent Skills/配置 | Shell | Shell | top100 |
-| 18 | [huggingface/transformers](https://github.com/huggingface/transformers) | 169,763 | 53 | Library | Python | Python | curated+top100 |
-| 19 | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | 165,415 | 54 | Web(自托管) | Python | Python, Gradio, FastAPI, 本地文件, 本地推理 | curated+top100 |
-| 20 | [langgenius/dify](https://github.com/langgenius/dify) | 162,672 | 58 | Web(自托管/云) | Python | TypeScript, Next.js, React, Tailwind, Pyt… | curated+top100 |
-| 21 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 160,671 | 59 | —(待补) | Python | Claude Code, UI/UX, 设计技能 | top100 |
-| 22 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | 160,556 | 60 | Web(自托管/Docker) | Svelte | Python, SvelteKit, FastAPI, SQLite, Chrom… | curated+top100 |
-| 23 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 159,757 | 62 | 桌面(Tauri) | Rust | Rust, Web, Tauri, Claude, Codex, Gemini | top100 |
-| 24 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | 158,454 | 63 | CLI | TypeScript | Python, Claude | top100 |
-| 25 | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157,167 | 65 | Web(自托管/云) | Python | Python, React, FastAPI, SQLite, PostgreSQL | curated+top100 |
-| 26 | [github/spec-kit](https://github.com/github/spec-kit) | 154,408 | 67 | CLI/Library | Python | Python | top100 |
-| 27 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 150,548 | 68 | Library | Python | Python | curated+top100 |
-| 28 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | 150,530 | 69 | Web(自托管) | Python | Python, TypeScript, 自定义节点编辑器, aiohttp, St… | curated+top100 |
-| 29 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 147,172 | 72 | 示例库 | Python | Python | top100 |
-| 30 | [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | 145,076 | 74 | 文档/合集 | 未标注 | 未标注 | top100 |
-| 31 | [garrytan/gstack](https://github.com/garrytan/gstack) | 142,850 | 78 | Agent Skills/配置 | TypeScript | TypeScript, Claude Code | top100 |
-| 32 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 138,287 | 82 | CLI/Library/Server | C++ | C, 内置 HTTP server, 自研 ggml | curated+top100 |
-| 33 | [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | 125,047 | 98 | 教程 | Jupyter Notebook | Jupyter Notebook, Jupyter, Azure OpenAI | top100 |
-| 34 | [openai/whisper](https://github.com/openai/whisper) | 114,449 | — | Library/CLI | Python | Python | curated |
-| 35 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,511 | — | Library/Server | Python | Python, FastAPI OpenAI | curated |
-| 36 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 95,169 | — | Web/CLI | TypeScript | Python | curated |
-| 37 | [lobehub/lobehub](https://github.com/lobehub/lobehub) | 86,527 | — | Web(自托管) | TypeScript | TypeScript | curated |
-| 38 | [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) | 76,458 | — | Web/CLI | Python | Python | curated |
-| 39 | [binary-husky/gpt_academic](https://github.com/binary-husky/gpt_academic) | 71,768 | — | Web(自托管) | Python | Python, Gradio | curated |
-| 40 | [mem0ai/mem0](https://github.com/mem0ai/mem0) | 70,232 | — | Library/云 | Python | TypeScript, Python, TS, PostgreSQL, Qdrant | curated |
-| 41 | [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) | 69,039 | — | CLI | Rust | Rust | curated |
-| 42 | [microsoft/autogen](https://github.com/microsoft/autogen) | 61,977 | — | Library | Python | Python | curated |
-| 43 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 61,638 | — | Library | Python | Python | curated |
-| 44 | [FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise) | 55,608 | — | Web(自托管) | TypeScript | TypeScript, React, MUI, Node.js, Express,… | curated |
-| 45 | [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53,198 | — | Library | Python | Python | curated |
-| 46 | [Aider-AI/aider](https://github.com/Aider-AI/aider) | 50,403 | — | CLI | Python | Python | curated |
+| 1 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 395,882 | 7 | AI 助手(跨平台) | TypeScript | TypeScript | top100 |
+| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | 343,004 | 12 | Agent Skills/配置 | Shell | Shell, Claude Code | top100 |
+| 3 | [obra/superpowers](https://github.com/obra/superpowers) | 335,096 | 14 | Agent Skills/配置 | Shell | Shell, Claude Code | top100 |
+| 4 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 319,644 | 15 | Agent Skills/配置 | JavaScript | JavaScript, Claude Code, Codex | top100 |
+| 5 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 269,408 | 19 | Agent | Python | Python | top100 |
+| 6 | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 239,514 | 23 | Agent Skills/配置 | 未标注 | 未标注, Claude Code | top100 |
+| 7 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 231,887 | 24 | CLI/TUI | TypeScript | TypeScript, Node.js | top100 |
+| 8 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 218,678 | 26 | API/云/自托管 | TypeScript | TypeScript, Next.js, Node.js | curated+top100 |
+| 9 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 213,584 | 28 | Web(自托管/云) | TypeScript | TypeScript, Vue 3, Vue Flow, PrimeVue, No… | curated+top100 |
+| 10 | [anthropics/skills](https://github.com/anthropics/skills) | 205,997 | 33 | Agent Skills/配置 | Python | Python, Claude | top100 |
+| 11 | [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | 201,463 | 35 | Library | C++ | C, Python | top100 |
+| 12 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | 200,488 | 36 | CLI/Library | Python | Python | top100 |
+| 13 | [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | 194,642 | 40 | Agent(实验) | Rust | Rust | top100 |
+| 14 | [ollama/ollama](https://github.com/ollama/ollama) | 189,752 | 43 | CLI/桌面/API | Go | Go, CLI, llama.cpp | curated+top100 |
+| 15 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188,391 | 44 | Web + CLI | Python | Python, Next.js, React, FastAPI, PostgreS… | curated+top100 |
+| 16 | [f/prompts.chat](https://github.com/f/prompts.chat) | 179,567 | 49 | 网站(可自托管) | MDX | HTML, ChatGPT | top100 |
+| 17 | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 173,743 | 52 | Agent Skills/配置 | Shell | Shell | top100 |
+| 18 | [huggingface/transformers](https://github.com/huggingface/transformers) | 169,724 | 53 | Library | Python | Python | curated+top100 |
+| 19 | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | 165,425 | 55 | Web(自托管) | Python | Python, Gradio, FastAPI, 本地文件, 本地推理 | curated+top100 |
+| 20 | [langgenius/dify](https://github.com/langgenius/dify) | 162,738 | 58 | Web(自托管/云) | Python | TypeScript, Next.js, React, Tailwind, Pyt… | curated+top100 |
+| 21 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 161,270 | 59 | —(待补) | Python | Claude Code, UI/UX, 设计技能 | top100 |
+| 22 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | 160,664 | 60 | Web(自托管/Docker) | Svelte | Python, SvelteKit, FastAPI, SQLite, Chrom… | curated+top100 |
+| 23 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 159,984 | 61 | 桌面(Tauri) | Rust | Rust, Web, Tauri, Claude, Codex, Gemini | top100 |
+| 24 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | 158,552 | 64 | CLI | TypeScript | Python, Claude | top100 |
+| 25 | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157,185 | 65 | Web(自托管/云) | Python | Python, React, FastAPI, SQLite, PostgreSQL | curated+top100 |
+| 26 | [github/spec-kit](https://github.com/github/spec-kit) | 154,636 | 67 | CLI/Library | Python | Python | top100 |
+| 27 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | 150,664 | 69 | Web(自托管) | Python | Python, TypeScript, 自定义节点编辑器, aiohttp, St… | curated+top100 |
+| 28 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 150,585 | 68 | Library | Python | Python | curated+top100 |
+| 29 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 147,319 | 72 | 示例库 | Python | Python | top100 |
+| 30 | [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | 145,105 | 75 | 文档/合集 | 未标注 | 未标注 | top100 |
+| 31 | [garrytan/gstack](https://github.com/garrytan/gstack) | 142,961 | 78 | Agent Skills/配置 | TypeScript | TypeScript, Claude Code | top100 |
+| 32 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 138,423 | 82 | CLI/Library/Server | C++ | C, 内置 HTTP server, 自研 ggml | curated+top100 |
+| 33 | [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | 125,104 | 98 | 教程 | Jupyter Notebook | Jupyter Notebook, Jupyter, Azure OpenAI | top100 |
+| 34 | [openai/whisper](https://github.com/openai/whisper) | 114,424 | — | Library/CLI | Python | Python | curated |
+| 35 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,562 | — | Library/Server | Python | Python, FastAPI OpenAI | curated |
+| 36 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 95,239 | — | Web/CLI | TypeScript | Python | curated |
+| 37 | [lobehub/lobehub](https://github.com/lobehub/lobehub) | 86,562 | — | Web(自托管) | TypeScript | TypeScript | curated |
+| 38 | [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) | 76,475 | — | Web/CLI | Python | Python | curated |
+| 39 | [binary-husky/gpt_academic](https://github.com/binary-husky/gpt_academic) | 71,771 | — | Web(自托管) | Python | Python, Gradio | curated |
+| 40 | [mem0ai/mem0](https://github.com/mem0ai/mem0) | 70,276 | — | Library/云 | Python | TypeScript, Python, TS, PostgreSQL, Qdrant | curated |
+| 41 | [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) | 69,051 | — | CLI | Rust | Rust | curated |
+| 42 | [microsoft/autogen](https://github.com/microsoft/autogen) | 61,981 | — | Library | Python | Python | curated |
+| 43 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 61,656 | — | Library | Python | Python | curated |
+| 44 | [FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise) | 55,610 | — | Web(自托管) | TypeScript | TypeScript, React, MUI, Node.js, Express,… | curated |
+| 45 | [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53,196 | — | Library | Python | Python | curated |
+| 46 | [Aider-AI/aider](https://github.com/Aider-AI/aider) | 50,409 | — | CLI | Python | Python | curated |
 | 47 | [oobabooga/textgen](https://github.com/oobabooga/textgen) | 47,756 | — | Web/桌面 | Python | Python | curated |
-| 48 | [milvus-io/milvus](https://github.com/milvus-io/milvus) | 46,833 | — | Server/云 | Go | Go | curated |
-| 49 | [deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed) | 43,403 | — | Library | Python | Python | curated |
-| 50 | [The-Vibe-Company/quivr](https://github.com/The-Vibe-Company/quivr) | 39,678 | — | Web(自托管/云) | Go | Python | curated |
-| 51 | [continuedev/continue](https://github.com/continuedev/continue) | 36,640 | — | IDE 插件(VSCode/Jet… | TypeScript | TypeScript, React, WebView, Node.js | curated |
-| 52 | [SillyTavern/SillyTavern](https://github.com/SillyTavern/SillyTavern) | 36,554 | — | Web(自托管) | JavaScript | JavaScript, 原生 JS, jQuery, Node.js, Expre… | curated |
-| 53 | [qdrant/qdrant](https://github.com/qdrant/qdrant) | 35,937 | — | Server/云 | Rust | Rust | curated |
-| 54 | [TabbyML/tabby](https://github.com/TabbyML/tabby) | 33,943 | — | Web/IDE 插件 | Rust | Rust, React, SQLite, PostgreSQL, 自托管模型 | curated |
-| 55 | [stanford-oval/storm](https://github.com/stanford-oval/storm) | 32,027 | — | Library/CLI | Python | Python | curated |
-| 56 | [labring/FastGPT](https://github.com/labring/FastGPT) | 30,167 | — | Web(自托管/云) | TypeScript | TypeScript, Next.js, React, Mantine, Node… | curated |
-| 57 | [chroma-core/chroma](https://github.com/chroma-core/chroma) | 29,852 | — | Library/Server | Rust | Rust, Python | curated |
+| 48 | [milvus-io/milvus](https://github.com/milvus-io/milvus) | 46,844 | — | Server/云 | Go | Go | curated |
+| 49 | [deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed) | 43,406 | — | Library | Python | Python | curated |
+| 50 | [The-Vibe-Company/quivr](https://github.com/The-Vibe-Company/quivr) | 39,681 | — | Web(自托管/云) | Go | Python | curated |
+| 51 | [continuedev/continue](https://github.com/continuedev/continue) | 36,642 | — | IDE 插件(VSCode/Jet… | TypeScript | TypeScript, React, WebView, Node.js | curated |
+| 52 | [SillyTavern/SillyTavern](https://github.com/SillyTavern/SillyTavern) | 36,592 | — | Web(自托管) | JavaScript | JavaScript, 原生 JS, jQuery, Node.js, Expre… | curated |
+| 53 | [qdrant/qdrant](https://github.com/qdrant/qdrant) | 35,952 | — | Server/云 | Rust | Rust | curated |
+| 54 | [TabbyML/tabby](https://github.com/TabbyML/tabby) | 33,944 | — | Web/IDE 插件 | Rust | Rust, React, SQLite, PostgreSQL, 自托管模型 | curated |
+| 55 | [stanford-oval/storm](https://github.com/stanford-oval/storm) | 32,036 | — | Library/CLI | Python | Python | curated |
+| 56 | [labring/FastGPT](https://github.com/labring/FastGPT) | 30,179 | — | Web(自托管/云) | TypeScript | TypeScript, Next.js, React, Mantine, Node… | curated |
+| 57 | [chroma-core/chroma](https://github.com/chroma-core/chroma) | 29,856 | — | Library/Server | Rust | Rust, Python | curated |
