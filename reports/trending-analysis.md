@@ -1,20 +1,21 @@
 # GitHub Trending 今日热榜产品分析
 
-> 采集：2026-12-16 ｜ 项目：11 ｜ AI 相关：9（82%）
+> 采集：2026-12-17 ｜ 项目：12 ｜ AI 相关：9（75%）
 
 | # | 项目 | 今日⭐ | 总⭐ | 语言 | AI | tags |
 | :--: | :--- | ---: | ---: | :--- | :--: | :--- |
-| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | +1,685 | 17,037 | Python | 是 | Python, agent, ai, ai-penetration-testing, autonomous-exploit-testing |
-| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | +3,193 | 107,678 | TypeScript | 是 | TypeScript, agent-skills, ai, ai-agents, ai-video |
-| 3 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | +672 | 273,318 | Python | 是 | Python, ai, ai-agent, ai-agents, anthropic |
-| 4 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | +1,216 | 14,399 | Rust | 否 | Rust, game-engine, gamedev, linux, minecraft |
-| 5 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | +2,654 | 18,164 | TypeScript | 是 | TypeScript |
-| 6 | [obra/superpowers](https://github.com/obra/superpowers) | +588 | 338,871 | Shell | 是 | Shell, ai, brainstorming, coding, obra |
-| 7 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | +968 | 41,520 | JavaScript | 是 | JavaScript, antigravity, claude, claude-code, claude-code-hooks |
-| 8 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | +76 | 49,616 | Python | 是 | Python, Foundation Model, 金融, 时间序列 |
-| 9 | [mattpocock/skills](https://github.com/mattpocock/skills) | +953 | 348,876 | Shell | 是 | Shell |
-| 10 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | +621 | 2,178 | Rust | 否 | Rust, artcraft, gpui, ms-teams |
-| 11 | [openai/plugins](https://github.com/openai/plugins) | +106 | 9,438 | JavaScript | 是 | JavaScript |
+| 1 | [openai/plugins](https://github.com/openai/plugins) | +621 | 10,053 | JavaScript | 是 | JavaScript |
+| 2 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | +830 | 2,588 | Rust | 否 | Rust, artcraft, gpui, ms-teams |
+| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | +2,126 | 108,506 | TypeScript | 是 | TypeScript, agent-skills, ai, ai-agents, ai-video |
+| 4 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | +899 | 71,237 | HTML | 是 | HTML, agentic-ai, agentic-coding, agentic-engineering, agentic-workflow |
+| 5 | [mattpocock/skills](https://github.com/mattpocock/skills) | +1,313 | 349,543 | Shell | 是 | Shell |
+| 6 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | +2,615 | 17,867 | Python | 是 | Python, agent, ai, ai-penetration-testing, autonomous-exploit-testing |
+| 7 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | +521 | 1,878 | C# | 是 | C#, avalonia, csharp, debugger, dotnet |
+| 8 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | +1,040 | 14,794 | Rust | 否 | Rust, game-engine, gamedev, linux, minecraft |
+| 9 | [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | +170 | 10,878 | Python | 是 | Python |
+| 10 | [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | +6 | 3,356 | Python | 是 | Python, inference, llm, llm-serving, llmops |
+| 11 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | +77 | 40,472 | Go | 是 | Go, containers, devsecops, docker, golang |
+| 12 | [gofiber/fiber](https://github.com/gofiber/fiber) | +124 | 40,660 | Go | 否 | Go, express, expressjs, fast, fiber |
 
 ## 新热点
 
