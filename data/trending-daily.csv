@@ -1,22 +1,21 @@
 rank,full_name,name,description,language,stars_today,total_stars,ai_related,tags,license,collected_at
-1,NVIDIA/NOCA,NOCA,"NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",Python,3282,7286,是,Python,Apache-2.0,2026-12-22
-2,google/GNM,GNM,"An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",Python,2300,7713,否,"Python, 3dmm, digital-human, gnm, parametric-model",Apache-2.0,2026-12-22
-3,deepseek-ai/3FS,3FS,A high-performance distributed file system designed to address the challenges of AI training and inference workloads.,C++,568,11918,是,"C++, ai-infra, distributed-file-system, erasure-coding, kvcache",MIT,2026-12-22
-4,kalil0321/reverse-api-engineer,reverse-api-engineer,"Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",Python,341,7011,是,Python,MIT,2026-12-22
-5,google/skills,skills,Agent Skills for Google products and technologies,Python,109,26536,是,"Python, google, googlecloud, skills",Apache-2.0,2026-12-22
-6,sickn33/agentic-awesome-skills,agentic-awesome-skills,"3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",Python,826,54005,是,"Python, agent-skills, agentic-skills, ai-agent-skills, ai-agents",MIT,2026-12-22
-7,HKUDS/Vibe-Trading,Vibe-Trading,"""Vibe-Trading: Your Personal Trading Agent""",Python,829,42121,是,"Python, ai-agent, algorithmic-trading, backtesting, fintech",MIT,2026-12-22
-8,NVIDIA/garak,garak,the LLM vulnerability scanner,Python,1024,12263,是,"Python, ai, llm-evaluation, llm-security, security-scanners",Apache-2.0,2026-12-22
-9,google-research/harness2,harness2,,Python,941,31996,否,Python,Apache-2.0,2026-12-22
-10,alibaba/open-code-review,open-code-review,"Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",Go,55,59824,是,"Go, AI, 代码审查",Apache-2.0,2026-12-22
-11,openhackai/OpenHack,OpenHack,The #1 Open Source Pentest Harness,TypeScript,1088,4613,是,"TypeScript, agents, ai, cybersecurity, hacking",AGPL-3.0,2026-12-22
-12,MengTo/Skills,Skills,"Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",HTML,918,12886,是,HTML,MIT,2026-12-22
-13,1jehuang/jcode,jcode,"High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",Rust,336,23617,是,"Rust, ai, ai-agent, ai-coding-agent, claude",MIT,2026-12-22
-14,twbs/bootstrap,bootstrap,"The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",JavaScript,16,175255,否,"JavaScript, bootstrap, css, css-framework, html",MIT,2026-12-22
-15,nextlevelbuilder/ui-ux-pro-max-skill,ui-ux-pro-max-skill,An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.,Python,415,166736,是,"Python, ai-skills, antigravity, claude, claude-code",MIT,2026-12-22
-16,fastrepl/anarlog,anarlog,"Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",Rust,803,12929,是,"Rust, ai-notetaker, byok, gpui, local-first",MIT,2026-12-22
-17,earendil-works/pi,pi,"AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",TypeScript,310,128305,是,TypeScript,MIT,2026-12-22
-18,Jakubantalik/transitions.dev,transitions.dev,"UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",HTML,110,7239,是,"HTML, design, motion, motionskill, product",NOASSERTION,2026-12-22
-19,vitejs/vite,vite,Next generation frontend tooling. It's fast!,TypeScript,32,84657,否,"TypeScript, build-tool, dev-server, frontend, hmr",MIT,2026-12-22
-20,Leonxlnx/cinetic,cinetic,"Cinematic launch films and motion design from code, directed by your coding agent.",TypeScript,1932,9854,是,"TypeScript, agent-skills, claude-code, claude-skills, launch-video",MIT,2026-12-22
-21,hacksider/Deep-Live-Cam,Deep-Live-Cam,real time face swap and one-click video deepfake with only a single image,Python,412,100345,是,"Python, ai, ai-deep-fake, ai-face, ai-webcam",AGPL-3.0,2026-12-22
+1,NVIDIA/NOCA,NOCA,"NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",Python,2494,8626,是,Python,Apache-2.0,2026-12-23
+2,google/GNM,GNM,"An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",Python,2300,8174,否,"Python, 3dmm, digital-human, gnm, parametric-model",Apache-2.0,2026-12-23
+3,deepseek-ai/3FS,3FS,A high-performance distributed file system designed to address the challenges of AI training and inference workloads.,C++,568,12111,是,"C++, ai-infra, distributed-file-system, erasure-coding, kvcache",MIT,2026-12-23
+4,kalil0321/reverse-api-engineer,reverse-api-engineer,"Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",Python,457,7741,是,Python,MIT,2026-12-23
+5,google/skills,skills,Agent Skills for Google products and technologies,Python,109,26707,是,"Python, google, googlecloud, skills",Apache-2.0,2026-12-23
+6,HKUDS/Vibe-Trading,Vibe-Trading,"""Vibe-Trading: Your Personal Trading Agent""",Python,829,42384,是,"Python, ai-agent, algorithmic-trading, backtesting, fintech",MIT,2026-12-23
+7,NVIDIA/garak,garak,the LLM vulnerability scanner,Python,1024,12502,是,"Python, ai, llm-evaluation, llm-security, security-scanners",Apache-2.0,2026-12-23
+8,google-research/harness2,harness2,,Python,516,32386,否,Python,Apache-2.0,2026-12-23
+9,alibaba/open-code-review,open-code-review,"Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",Go,55,59973,是,"Go, AI, 代码审查",Apache-2.0,2026-12-23
+10,openhackai/OpenHack,OpenHack,The #1 Open Source Pentest Harness,TypeScript,1088,4946,是,"TypeScript, agents, ai, cybersecurity, hacking",AGPL-3.0,2026-12-23
+11,MengTo/Skills,Skills,"Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",HTML,918,13136,是,HTML,MIT,2026-12-23
+12,1jehuang/jcode,jcode,"High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",Rust,336,23726,是,"Rust, ai, ai-agent, ai-coding-agent, claude",MIT,2026-12-23
+13,twbs/bootstrap,bootstrap,"The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",JavaScript,16,175374,否,"JavaScript, bootstrap, css, css-framework, html",MIT,2026-12-23
+14,nextlevelbuilder/ui-ux-pro-max-skill,ui-ux-pro-max-skill,An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.,Python,415,167269,是,"Python, ai-skills, antigravity, claude, claude-code",MIT,2026-12-23
+15,fastrepl/anarlog,anarlog,"Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",Rust,803,13237,是,"Rust, ai-notetaker, byok, gpui, local-first",MIT,2026-12-23
+16,earendil-works/pi,pi,"AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",TypeScript,310,128509,是,TypeScript,MIT,2026-12-23
+17,Jakubantalik/transitions.dev,transitions.dev,"UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",HTML,298,7436,是,"HTML, design, motion, motionskill, product",NOASSERTION,2026-12-23
+18,vitejs/vite,vite,Next generation frontend tooling. It's fast!,TypeScript,158,84773,否,"TypeScript, build-tool, dev-server, frontend, hmr",MIT,2026-12-23
+19,Leonxlnx/cinetic,cinetic,"Cinematic launch films and motion design from code, directed by your coding agent.",TypeScript,1932,10390,是,"TypeScript, agent-skills, claude-code, claude-skills, launch-video",MIT,2026-12-23
+20,hacksider/Deep-Live-Cam,Deep-Live-Cam,real time face swap and one-click video deepfake with only a single image,Python,412,100617,是,"Python, ai, ai-deep-fake, ai-face, ai-webcam",AGPL-3.0,2026-12-23
