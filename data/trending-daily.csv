@@ -1,13 +1,22 @@
 rank,full_name,name,description,language,stars_today,total_stars,ai_related,tags,license,collected_at
-1,openai/plugins,plugins,OpenAI Plugins,JavaScript,621,10053,是,JavaScript,NOASSERTION,2026-12-17
-2,danieldaeschle/rusty-teams,rusty-teams,"A fast, native Microsoft Teams chat client.",Rust,830,2588,否,"Rust, artcraft, gpui, ms-teams",MIT,2026-12-17
-3,heygen-com/hyperframes,hyperframes,"Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",TypeScript,2126,108506,是,"TypeScript, agent-skills, ai, ai-agents, ai-video",Apache-2.0,2026-12-17
-4,shanraisshan/claude-code-best-practice,claude-code-best-practice,from vibe coding to agentic engineering - practice makes claude perfect,HTML,899,71237,是,"HTML, agentic-ai, agentic-coding, agentic-engineering, agentic-workflow",MIT,2026-12-17
-5,mattpocock/skills,skills,Skills for Real Engineers. Straight from my .agents directory.,Shell,1313,349543,是,Shell,MIT,2026-12-17
-6,BitterSecurity/Decepticon,Decepticon,Autonomous Hacking Agent for Red Team,Python,2615,17867,是,"Python, agent, ai, ai-penetration-testing, autonomous-exploit-testing",Apache-2.0,2026-12-17
-7,Zaneris/passenger,passenger,"An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",C#,521,1878,是,"C#, avalonia, csharp, debugger, dotnet",MIT,2026-12-17
-8,horizon-rust/horizon,horizon,Minecraft 26.3 rewritten in Rust.,Rust,1040,14794,否,"Rust, game-engine, gamedev, linux, minecraft",NOASSERTION,2026-12-17
-9,jamwithai/production-agentic-rag-course,production-agentic-rag-course,,Python,170,10878,是,Python,MIT,2026-12-17
-10,vllm-project/vllm-ascend,vllm-ascend,Community maintained hardware plugin for vLLM on Huawei Ascend,Python,6,3356,是,"Python, inference, llm, llm-serving, llmops",Apache-2.0,2026-12-17
-11,aquasecurity/trivy,trivy,"Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",Go,77,40472,是,"Go, containers, devsecops, docker, golang",Apache-2.0,2026-12-17
-12,gofiber/fiber,fiber,⚡️ Express inspired web framework written in Go,Go,124,40660,否,"Go, express, expressjs, fast, fiber",MIT,2026-12-17
+1,NVIDIA/NOCA,NOCA,"NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",Python,3282,7286,是,Python,Apache-2.0,2026-12-22
+2,google/GNM,GNM,"An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",Python,2300,7713,否,"Python, 3dmm, digital-human, gnm, parametric-model",Apache-2.0,2026-12-22
+3,deepseek-ai/3FS,3FS,A high-performance distributed file system designed to address the challenges of AI training and inference workloads.,C++,568,11918,是,"C++, ai-infra, distributed-file-system, erasure-coding, kvcache",MIT,2026-12-22
+4,kalil0321/reverse-api-engineer,reverse-api-engineer,"Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",Python,341,7011,是,Python,MIT,2026-12-22
+5,google/skills,skills,Agent Skills for Google products and technologies,Python,109,26536,是,"Python, google, googlecloud, skills",Apache-2.0,2026-12-22
+6,sickn33/agentic-awesome-skills,agentic-awesome-skills,"3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",Python,826,54005,是,"Python, agent-skills, agentic-skills, ai-agent-skills, ai-agents",MIT,2026-12-22
+7,HKUDS/Vibe-Trading,Vibe-Trading,"""Vibe-Trading: Your Personal Trading Agent""",Python,829,42121,是,"Python, ai-agent, algorithmic-trading, backtesting, fintech",MIT,2026-12-22
+8,NVIDIA/garak,garak,the LLM vulnerability scanner,Python,1024,12263,是,"Python, ai, llm-evaluation, llm-security, security-scanners",Apache-2.0,2026-12-22
+9,google-research/harness2,harness2,,Python,941,31996,否,Python,Apache-2.0,2026-12-22
+10,alibaba/open-code-review,open-code-review,"Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",Go,55,59824,是,"Go, AI, 代码审查",Apache-2.0,2026-12-22
+11,openhackai/OpenHack,OpenHack,The #1 Open Source Pentest Harness,TypeScript,1088,4613,是,"TypeScript, agents, ai, cybersecurity, hacking",AGPL-3.0,2026-12-22
+12,MengTo/Skills,Skills,"Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",HTML,918,12886,是,HTML,MIT,2026-12-22
+13,1jehuang/jcode,jcode,"High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",Rust,336,23617,是,"Rust, ai, ai-agent, ai-coding-agent, claude",MIT,2026-12-22
+14,twbs/bootstrap,bootstrap,"The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",JavaScript,16,175255,否,"JavaScript, bootstrap, css, css-framework, html",MIT,2026-12-22
+15,nextlevelbuilder/ui-ux-pro-max-skill,ui-ux-pro-max-skill,An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.,Python,415,166736,是,"Python, ai-skills, antigravity, claude, claude-code",MIT,2026-12-22
+16,fastrepl/anarlog,anarlog,"Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",Rust,803,12929,是,"Rust, ai-notetaker, byok, gpui, local-first",MIT,2026-12-22
+17,earendil-works/pi,pi,"AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",TypeScript,310,128305,是,TypeScript,MIT,2026-12-22
+18,Jakubantalik/transitions.dev,transitions.dev,"UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",HTML,110,7239,是,"HTML, design, motion, motionskill, product",NOASSERTION,2026-12-22
+19,vitejs/vite,vite,Next generation frontend tooling. It's fast!,TypeScript,32,84657,否,"TypeScript, build-tool, dev-server, frontend, hmr",MIT,2026-12-22
+20,Leonxlnx/cinetic,cinetic,"Cinematic launch films and motion design from code, directed by your coding agent.",TypeScript,1932,9854,是,"TypeScript, agent-skills, claude-code, claude-skills, launch-video",MIT,2026-12-22
+21,hacksider/Deep-Live-Cam,Deep-Live-Cam,real time face swap and one-click video deepfake with only a single image,Python,412,100345,是,"Python, ai, ai-deep-fake, ai-face, ai-webcam",AGPL-3.0,2026-12-22

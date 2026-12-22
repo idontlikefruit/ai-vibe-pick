@@ -1,21 +1,30 @@
 # GitHub Trending 今日热榜产品分析
 
-> 采集：2026-12-17 ｜ 项目：12 ｜ AI 相关：9（75%）
+> 采集：2026-12-22 ｜ 项目：21 ｜ AI 相关：17（81%）
 
 | # | 项目 | 今日⭐ | 总⭐ | 语言 | AI | tags |
 | :--: | :--- | ---: | ---: | :--- | :--: | :--- |
-| 1 | [openai/plugins](https://github.com/openai/plugins) | +621 | 10,053 | JavaScript | 是 | JavaScript |
-| 2 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | +830 | 2,588 | Rust | 否 | Rust, artcraft, gpui, ms-teams |
-| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | +2,126 | 108,506 | TypeScript | 是 | TypeScript, agent-skills, ai, ai-agents, ai-video |
-| 4 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | +899 | 71,237 | HTML | 是 | HTML, agentic-ai, agentic-coding, agentic-engineering, agentic-workflow |
-| 5 | [mattpocock/skills](https://github.com/mattpocock/skills) | +1,313 | 349,543 | Shell | 是 | Shell |
-| 6 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | +2,615 | 17,867 | Python | 是 | Python, agent, ai, ai-penetration-testing, autonomous-exploit-testing |
-| 7 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | +521 | 1,878 | C# | 是 | C#, avalonia, csharp, debugger, dotnet |
-| 8 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | +1,040 | 14,794 | Rust | 否 | Rust, game-engine, gamedev, linux, minecraft |
-| 9 | [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | +170 | 10,878 | Python | 是 | Python |
-| 10 | [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | +6 | 3,356 | Python | 是 | Python, inference, llm, llm-serving, llmops |
-| 11 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | +77 | 40,472 | Go | 是 | Go, containers, devsecops, docker, golang |
-| 12 | [gofiber/fiber](https://github.com/gofiber/fiber) | +124 | 40,660 | Go | 否 | Go, express, expressjs, fast, fiber |
+| 1 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | +3,282 | 7,286 | Python | 是 | Python |
+| 2 | [google/GNM](https://github.com/google/GNM) | +2,300 | 7,713 | Python | 否 | Python, 3dmm, digital-human, gnm, parametric-model |
+| 3 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | +568 | 11,918 | C++ | 是 | C++, ai-infra, distributed-file-system, erasure-coding, kvcache |
+| 4 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | +341 | 7,011 | Python | 是 | Python |
+| 5 | [google/skills](https://github.com/google/skills) | +109 | 26,536 | Python | 是 | Python, google, googlecloud, skills |
+| 6 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | +826 | 54,005 | Python | 是 | Python, agent-skills, agentic-skills, ai-agent-skills, ai-agents |
+| 7 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | +829 | 42,121 | Python | 是 | Python, ai-agent, algorithmic-trading, backtesting, fintech |
+| 8 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | +1,024 | 12,263 | Python | 是 | Python, ai, llm-evaluation, llm-security, security-scanners |
+| 9 | [google-research/harness2](https://github.com/google-research/harness2) | +941 | 31,996 | Python | 否 | Python |
+| 10 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | +55 | 59,824 | Go | 是 | Go, AI, 代码审查 |
+| 11 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | +1,088 | 4,613 | TypeScript | 是 | TypeScript, agents, ai, cybersecurity, hacking |
+| 12 | [MengTo/Skills](https://github.com/MengTo/Skills) | +918 | 12,886 | HTML | 是 | HTML |
+| 13 | [1jehuang/jcode](https://github.com/1jehuang/jcode) | +336 | 23,617 | Rust | 是 | Rust, ai, ai-agent, ai-coding-agent, claude |
+| 14 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | +16 | 175,255 | JavaScript | 否 | JavaScript, bootstrap, css, css-framework, html |
+| 15 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | +415 | 166,736 | Python | 是 | Python, ai-skills, antigravity, claude, claude-code |
+| 16 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | +803 | 12,929 | Rust | 是 | Rust, ai-notetaker, byok, gpui, local-first |
+| 17 | [earendil-works/pi](https://github.com/earendil-works/pi) | +310 | 128,305 | TypeScript | 是 | TypeScript |
+| 18 | [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) | +110 | 7,239 | HTML | 是 | HTML, design, motion, motionskill, product |
+| 19 | [vitejs/vite](https://github.com/vitejs/vite) | +32 | 84,657 | TypeScript | 否 | TypeScript, build-tool, dev-server, frontend, hmr |
+| 20 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | +1,932 | 9,854 | TypeScript | 是 | TypeScript, agent-skills, claude-code, claude-skills, launch-video |
+| 21 | [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | +412 | 100,345 | Python | 是 | Python, ai, ai-deep-fake, ai-face, ai-webcam |
 
 ## 新热点
 
