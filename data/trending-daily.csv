@@ -1,21 +1,24 @@
 rank,full_name,name,description,language,stars_today,total_stars,ai_related,tags,license,collected_at
-1,NVIDIA/NOCA,NOCA,"NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",Python,2494,8626,是,Python,Apache-2.0,2026-12-23
-2,google/GNM,GNM,"An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",Python,2300,8174,否,"Python, 3dmm, digital-human, gnm, parametric-model",Apache-2.0,2026-12-23
-3,deepseek-ai/3FS,3FS,A high-performance distributed file system designed to address the challenges of AI training and inference workloads.,C++,568,12111,是,"C++, ai-infra, distributed-file-system, erasure-coding, kvcache",MIT,2026-12-23
-4,kalil0321/reverse-api-engineer,reverse-api-engineer,"Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",Python,457,7741,是,Python,MIT,2026-12-23
-5,google/skills,skills,Agent Skills for Google products and technologies,Python,109,26707,是,"Python, google, googlecloud, skills",Apache-2.0,2026-12-23
-6,HKUDS/Vibe-Trading,Vibe-Trading,"""Vibe-Trading: Your Personal Trading Agent""",Python,829,42384,是,"Python, ai-agent, algorithmic-trading, backtesting, fintech",MIT,2026-12-23
-7,NVIDIA/garak,garak,the LLM vulnerability scanner,Python,1024,12502,是,"Python, ai, llm-evaluation, llm-security, security-scanners",Apache-2.0,2026-12-23
-8,google-research/harness2,harness2,,Python,516,32386,否,Python,Apache-2.0,2026-12-23
-9,alibaba/open-code-review,open-code-review,"Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",Go,55,59973,是,"Go, AI, 代码审查",Apache-2.0,2026-12-23
-10,openhackai/OpenHack,OpenHack,The #1 Open Source Pentest Harness,TypeScript,1088,4946,是,"TypeScript, agents, ai, cybersecurity, hacking",AGPL-3.0,2026-12-23
-11,MengTo/Skills,Skills,"Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",HTML,918,13136,是,HTML,MIT,2026-12-23
-12,1jehuang/jcode,jcode,"High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",Rust,336,23726,是,"Rust, ai, ai-agent, ai-coding-agent, claude",MIT,2026-12-23
-13,twbs/bootstrap,bootstrap,"The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",JavaScript,16,175374,否,"JavaScript, bootstrap, css, css-framework, html",MIT,2026-12-23
-14,nextlevelbuilder/ui-ux-pro-max-skill,ui-ux-pro-max-skill,An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.,Python,415,167269,是,"Python, ai-skills, antigravity, claude, claude-code",MIT,2026-12-23
-15,fastrepl/anarlog,anarlog,"Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",Rust,803,13237,是,"Rust, ai-notetaker, byok, gpui, local-first",MIT,2026-12-23
-16,earendil-works/pi,pi,"AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",TypeScript,310,128509,是,TypeScript,MIT,2026-12-23
-17,Jakubantalik/transitions.dev,transitions.dev,"UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",HTML,298,7436,是,"HTML, design, motion, motionskill, product",NOASSERTION,2026-12-23
-18,vitejs/vite,vite,Next generation frontend tooling. It's fast!,TypeScript,158,84773,否,"TypeScript, build-tool, dev-server, frontend, hmr",MIT,2026-12-23
-19,Leonxlnx/cinetic,cinetic,"Cinematic launch films and motion design from code, directed by your coding agent.",TypeScript,1932,10390,是,"TypeScript, agent-skills, claude-code, claude-skills, launch-video",MIT,2026-12-23
-20,hacksider/Deep-Live-Cam,Deep-Live-Cam,real time face swap and one-click video deepfake with only a single image,Python,412,100617,是,"Python, ai, ai-deep-fake, ai-face, ai-webcam",AGPL-3.0,2026-12-23
+1,mlflow/mlflow,mlflow,"The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",Python,14,29394,是,"Python, agentops, agents, ai, ai-governance",Apache-2.0,2026-12-24
+2,pydantic/pydantic,pydantic,Data validation using Python type hints,Python,32,30098,否,"Python, hints, json-schema, parsing, pydantic",MIT,2026-12-24
+3,apache/kafka,kafka,Apache Kafka - A distributed event streaming platform,Java,11,34442,否,"Java, kafka, scala, streaming",Apache-2.0,2026-12-24
+4,solidjs/solid,solid,"A declarative, efficient, and flexible JavaScript library for building user interfaces.",TypeScript,1,37173,是,"TypeScript, declarative, fine-grained, javascript, jsx",MIT,2026-12-24
+5,sveltejs/svelte,svelte,web development for the rest of us,JavaScript,18,90248,否,"JavaScript, compiler, template, ui",MIT,2026-12-24
+6,golang/go,go,The Go programming language,Go,45,138409,否,"Go, golang, language, programming-language",BSD-3-Clause,2026-12-24
+7,dmlc/xgboost,xgboost,"Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",C++,5,29147,是,"C++, distributed-systems, gbdt, gbm, gbrt",Apache-2.0,2026-12-24
+8,vllm-project/vllm,vllm,A high-throughput and memory-efficient inference and serving engine for LLMs,Python,55,99407,是,"Python, amd, blackwell, cuda, deepseek",Apache-2.0,2026-12-24
+9,n8n-io/n8n,n8n,"Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",TypeScript,137,215102,是,"TypeScript, ai, apis, automation, cli",NOASSERTION,2026-12-24
+10,electron/electron,electron,"Build cross-platform desktop apps with JavaScript, HTML, and CSS",C++,43,124493,否,"C++, c-plus-plus, chrome, css, electron",MIT,2026-12-24
+11,eslint/eslint,eslint,Find and fix problems in your JavaScript code.,JavaScript,4,27766,否,"JavaScript, ecmascript, eslint, linter, static-code-analysis",MIT,2026-12-24
+12,ruvnet/RuView,RuView,"π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",Rust,676,110028,是,"Rust, claude, claude-code, esp32, firmware",MIT,2026-12-24
+13,gohugoio/hugo,hugo,The world’s fastest framework for building websites.,Go,14,90843,否,"Go, blog-engine, cms, content-management-system, documentation-tool",Apache-2.0,2026-12-24
+14,nextlevelbuilder/ui-ux-pro-max-skill,ui-ux-pro-max-skill,An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.,Python,1255,168486,是,"Python, ai-skills, antigravity, claude, claude-code",MIT,2026-12-24
+15,mongodb/mongo,mongo,The MongoDB Database,C++,23,28783,否,"C++, c-plus-plus, database, mongodb, nosql",NOASSERTION,2026-12-24
+16,keycloak/keycloak,keycloak,Open Source Identity and Access Management For Modern Applications and Services,Java,24,38562,否,"Java, keycloak, oidc, saml",Apache-2.0,2026-12-24
+17,kalil0321/reverse-api-engineer,reverse-api-engineer,"Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",Python,851,8544,是,Python,MIT,2026-12-24
+18,NVIDIA/NOCA,NOCA,"NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",Python,2976,11120,是,Python,Apache-2.0,2026-12-24
+19,earendil-works/pi,pi,"AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",TypeScript,534,128952,是,TypeScript,MIT,2026-12-24
+20,appwrite/appwrite,appwrite,"The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",TypeScript,34,59198,是,"TypeScript, android, appwrite, backend, backend-as-a-service",BSD-3-Clause,2026-12-24
+21,alibaba/open-code-review,open-code-review,"Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",Go,419,60339,是,"Go, AI, 代码审查",Apache-2.0,2026-12-24
+22,mrdoob/three.js,three.js,JavaScript 3D Library.,JavaScript,149,122260,否,"JavaScript, 3d, augmented-reality, canvas, html5",MIT,2026-12-24
+23,evanw/esbuild,esbuild,An extremely fast bundler for the web,Go,4,40298,否,"Go, bundler, commonjs, compiler, css",MIT,2026-12-24

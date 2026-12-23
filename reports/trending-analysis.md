@@ -1,29 +1,32 @@
 # GitHub Trending 今日热榜产品分析
 
-> 采集：2026-12-23 ｜ 项目：20 ｜ AI 相关：16（80%）
+> 采集：2026-12-24 ｜ 项目：23 ｜ AI 相关：12（52%）
 
 | # | 项目 | 今日⭐ | 总⭐ | 语言 | AI | tags |
 | :--: | :--- | ---: | ---: | :--- | :--: | :--- |
-| 1 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | +2,494 | 8,626 | Python | 是 | Python |
-| 2 | [google/GNM](https://github.com/google/GNM) | +2,300 | 8,174 | Python | 否 | Python, 3dmm, digital-human, gnm, parametric-model |
-| 3 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | +568 | 12,111 | C++ | 是 | C++, ai-infra, distributed-file-system, erasure-coding, kvcache |
-| 4 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | +457 | 7,741 | Python | 是 | Python |
-| 5 | [google/skills](https://github.com/google/skills) | +109 | 26,707 | Python | 是 | Python, google, googlecloud, skills |
-| 6 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | +829 | 42,384 | Python | 是 | Python, ai-agent, algorithmic-trading, backtesting, fintech |
-| 7 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | +1,024 | 12,502 | Python | 是 | Python, ai, llm-evaluation, llm-security, security-scanners |
-| 8 | [google-research/harness2](https://github.com/google-research/harness2) | +516 | 32,386 | Python | 否 | Python |
-| 9 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | +55 | 59,973 | Go | 是 | Go, AI, 代码审查 |
-| 10 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | +1,088 | 4,946 | TypeScript | 是 | TypeScript, agents, ai, cybersecurity, hacking |
-| 11 | [MengTo/Skills](https://github.com/MengTo/Skills) | +918 | 13,136 | HTML | 是 | HTML |
-| 12 | [1jehuang/jcode](https://github.com/1jehuang/jcode) | +336 | 23,726 | Rust | 是 | Rust, ai, ai-agent, ai-coding-agent, claude |
-| 13 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | +16 | 175,374 | JavaScript | 否 | JavaScript, bootstrap, css, css-framework, html |
-| 14 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | +415 | 167,269 | Python | 是 | Python, ai-skills, antigravity, claude, claude-code |
-| 15 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | +803 | 13,237 | Rust | 是 | Rust, ai-notetaker, byok, gpui, local-first |
-| 16 | [earendil-works/pi](https://github.com/earendil-works/pi) | +310 | 128,509 | TypeScript | 是 | TypeScript |
-| 17 | [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) | +298 | 7,436 | HTML | 是 | HTML, design, motion, motionskill, product |
-| 18 | [vitejs/vite](https://github.com/vitejs/vite) | +158 | 84,773 | TypeScript | 否 | TypeScript, build-tool, dev-server, frontend, hmr |
-| 19 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | +1,932 | 10,390 | TypeScript | 是 | TypeScript, agent-skills, claude-code, claude-skills, launch-video |
-| 20 | [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | +412 | 100,617 | Python | 是 | Python, ai, ai-deep-fake, ai-face, ai-webcam |
+| 1 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | +14 | 29,394 | Python | 是 | Python, agentops, agents, ai, ai-governance |
+| 2 | [pydantic/pydantic](https://github.com/pydantic/pydantic) | +32 | 30,098 | Python | 否 | Python, hints, json-schema, parsing, pydantic |
+| 3 | [apache/kafka](https://github.com/apache/kafka) | +11 | 34,442 | Java | 否 | Java, kafka, scala, streaming |
+| 4 | [solidjs/solid](https://github.com/solidjs/solid) | +1 | 37,173 | TypeScript | 是 | TypeScript, declarative, fine-grained, javascript, jsx |
+| 5 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | +18 | 90,248 | JavaScript | 否 | JavaScript, compiler, template, ui |
+| 6 | [golang/go](https://github.com/golang/go) | +45 | 138,409 | Go | 否 | Go, golang, language, programming-language |
+| 7 | [dmlc/xgboost](https://github.com/dmlc/xgboost) | +5 | 29,147 | C++ | 是 | C++, distributed-systems, gbdt, gbm, gbrt |
+| 8 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | +55 | 99,407 | Python | 是 | Python, amd, blackwell, cuda, deepseek |
+| 9 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | +137 | 215,102 | TypeScript | 是 | TypeScript, ai, apis, automation, cli |
+| 10 | [electron/electron](https://github.com/electron/electron) | +43 | 124,493 | C++ | 否 | C++, c-plus-plus, chrome, css, electron |
+| 11 | [eslint/eslint](https://github.com/eslint/eslint) | +4 | 27,766 | JavaScript | 否 | JavaScript, ecmascript, eslint, linter, static-code-analysis |
+| 12 | [ruvnet/RuView](https://github.com/ruvnet/RuView) | +676 | 110,028 | Rust | 是 | Rust, claude, claude-code, esp32, firmware |
+| 13 | [gohugoio/hugo](https://github.com/gohugoio/hugo) | +14 | 90,843 | Go | 否 | Go, blog-engine, cms, content-management-system, documentation-tool |
+| 14 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | +1,255 | 168,486 | Python | 是 | Python, ai-skills, antigravity, claude, claude-code |
+| 15 | [mongodb/mongo](https://github.com/mongodb/mongo) | +23 | 28,783 | C++ | 否 | C++, c-plus-plus, database, mongodb, nosql |
+| 16 | [keycloak/keycloak](https://github.com/keycloak/keycloak) | +24 | 38,562 | Java | 否 | Java, keycloak, oidc, saml |
+| 17 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | +851 | 8,544 | Python | 是 | Python |
+| 18 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | +2,976 | 11,120 | Python | 是 | Python |
+| 19 | [earendil-works/pi](https://github.com/earendil-works/pi) | +534 | 128,952 | TypeScript | 是 | TypeScript |
+| 20 | [appwrite/appwrite](https://github.com/appwrite/appwrite) | +34 | 59,198 | TypeScript | 是 | TypeScript, android, appwrite, backend, backend-as-a-service |
+| 21 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | +419 | 60,339 | Go | 是 | Go, AI, 代码审查 |
+| 22 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | +149 | 122,260 | JavaScript | 否 | JavaScript, 3d, augmented-reality, canvas, html5 |
+| 23 | [evanw/esbuild](https://github.com/evanw/esbuild) | +4 | 40,298 | Go | 否 | Go, bundler, commonjs, compiler, css |
 
 ## 新热点
 
