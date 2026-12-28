@@ -5,11 +5,11 @@
 **统计 GitHub 知名 AI 项目的技术选型：类型 · 前后端 · 数据库 · LLM · 技术栈 tags**
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
-![Projects](https://img.shields.io/badge/projects-136-blue.svg)
+![Projects](https://img.shields.io/badge/projects-134-blue.svg)
 ![Top100](https://img.shields.io/badge/Top--100_AI-32-orange.svg)
 ![Stars](https://img.shields.io/github/stars/idontlikefruit/ai-vibe-pick?style=social)
 ![Last Commit](https://img.shields.io/github/last-commit/idontlikefruit/ai-vibe-pick)
-![Data](https://img.shields.io/badge/data%20as%20of-2026--12--28-brightgreen)
+![Data](https://img.shields.io/badge/data%20as%20of-2026--12--29-brightgreen)
 
 </div>
 
@@ -17,7 +17,7 @@
 
 ## 🧭 AI 技术选型助手（Skill）
 
-> 告诉我你要做什么项目，我基于本仓库 **136 个真实 GitHub 项目（其中 AI 相关 66 个）** 的技术栈数据，给你一套有据可依的选型推荐（不凭空编造，每个推荐都引用真实项目）。
+> 告诉我你要做什么项目，我基于本仓库 **134 个真实 GitHub 项目（其中 AI 相关 66 个）** 的技术栈数据，给你一套有据可依的选型推荐（不凭空编造，每个推荐都引用真实项目）。
 
 ### 怎么用
 
@@ -47,7 +47,7 @@
 - [📊 全站历史总榜 Top-100 分析](#-全站历史总榜-top-100-分析)
 - [🔥 Trending 今日热榜产品分析](#-trending-今日热榜产品分析)
 - [🏷️ 技术栈 tags（新属性）](#️-技术栈-tags新属性)
-- [📋 全部项目元数据（136 个）](#-全部项目元数据136-个)
+- [📋 全部项目元数据（134 个）](#-全部项目元数据134-个)
 - [📁 目录结构](#-目录结构)
 - [📦 数据文件](#-数据文件)
 - [🗺️ 采集字段](#️-采集字段)
@@ -58,9 +58,9 @@
 
 ## 📊 全站历史总榜 Top-100 分析
 
-> 来源：[EvanLi/Github-Ranking · Top-100-stars](https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Top-100-stars.md) ｜ 采集：2026-12-28 ｜ 数据：[`data/top-100-stars.csv`](data/top-100-stars.csv) · [`data/source-top-100-stars.md`](data/source-top-100-stars.md)
+> 来源：[EvanLi/Github-Ranking · Top-100-stars](https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Top-100-stars.md) ｜ 采集：2026-12-29 ｜ 数据：[`data/top-100-stars.csv`](data/top-100-stars.csv) · [`data/source-top-100-stars.md`](data/source-top-100-stars.md)
 
-**一句话结论**：GitHub 全站历史 Star 总榜前 100 里，**32 个是 AI / Agent 生态项目**。本次无新进入或移出。
+**一句话结论**：GitHub 全站历史 Star 总榜前 100 里，**32 个是 AI / Agent 生态项目**。本次新增 `Panniantong/Agent-Reach`；移出 `addyosmani/agent-skills`。
 
 ### 类别分布（人工分类，共 100）
 
@@ -76,10 +76,10 @@
 
 | 语言 | 数量 | 语言 | 数量 |
 | :--- | ---: | :--- | ---: |
-| Python | 26 | C | 3 |
+| Python | 27 | C | 3 |
 | TypeScript | 18 | C++ | 3 |
 | 未标注 | 12 | HTML | 2 |
-| JavaScript | 12 | Batchfile | 1 |
+| JavaScript | 11 | Batchfile | 1 |
 | Rust | 7 | Jupyter Notebook | 1 |
 | Go | 5 | Dart | 1 |
 | Shell | 4 | MDX | 1 |
@@ -90,136 +90,135 @@
 
 | 榜号 | 项目 | ⭐ Stars | 主语言 | AI 相关 | 框架 tags | 简介 |
 | :---: | :--- | ---: | :--- | :---: | :--- | :--- |
-| 1 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 571,281 | Markdown | 否 | 教程 | Master programming by recreating your fav… |
-| 2 | [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | 559,107 | 未标注 | 否 | Awesome 清单 | 😎 Awesome lists about all kinds of intere… |
-| 3 | [morluto/rea](https://github.com/morluto/rea) | 511,845 | TypeScript | 否 | TypeScript | Reverse engineer anything, Reimagine ever… |
-| 4 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | 506,490 | Python | 否 | API 清单 | A collective list of free APIs |
-| 5 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460,612 | TypeScript | 否 | React, Node.js | freeCodeCamp.org's open-source codebase a… |
-| 6 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 404,402 | Python | 否 | 书籍 | :books: Freely available programming books |
-| 7 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 396,883 | TypeScript | 是 | TypeScript | The AI that really does things. Any OS. A… |
-| 8 | [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | 381,567 | Python | 否 | 教程 | Learn how to design large-scale systems. … |
-| 9 | [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374,627 | TypeScript | 否 | Next.js, React | Interactive roadmaps, guides and other ed… |
-| 10 | [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) | 366,179 | 未标注 | 否 | 教程 | A complete computer science study plan to… |
-| 11 | [mattpocock/skills](https://github.com/mattpocock/skills) | 358,133 | Shell | 是 | Shell, Claude Code | Skills for Real Engineers. Straight from … |
-| 12 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 350,232 | 未标注 | 否 | Awesome 清单 | A list of Free Software network services … |
-| 13 | [obra/superpowers](https://github.com/obra/superpowers) | 344,176 | Shell | 是 | Shell, Claude Code | An agentic skills framework & software de… |
-| 14 | [vinta/awesome-python](https://github.com/vinta/awesome-python) | 342,698 | Python | 否 | Awesome 清单 | The definitive list that answers "I want … |
-| 15 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 329,834 | JavaScript | 是 | JavaScript, Claude Code, Codex | The agent harness performance optimizatio… |
-| 16 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 300,799 | TypeScript | 否 | TypeScript | DeepSeek Harness: Everything is a Plugin. |
-| 17 | [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 292,391 | Python | 否 | 教程 | Curated list of project-based tutorials |
-| 18 | [996icu/996.ICU](https://github.com/996icu/996.ICU) | 277,186 | 未标注 | 否 | 社会议题 | Repo for counting stars and contributing.… |
-| 19 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 276,489 | Python | 是 | Python | The agent that grows with you |
-| 20 | [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | 269,186 | 未标注 | 否 | 清单 | A collection of inspiring lists, manuals,… |
-| 21 | [torvalds/linux](https://github.com/torvalds/linux) | 258,038 | C | 否 | C, Linux 内核 | Linux kernel source tree |
-| 22 | [react/react](https://github.com/react/react) | 251,658 | JavaScript | 否 | React | The library for web and native user inter… |
-| 23 | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 243,335 | 未标注 | 是 | 未标注, Claude Code | A single CLAUDE.md file to improve Claude… |
-| 24 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 236,650 | Rust | 是 | TypeScript, Node.js | The open source coding agent. |
-| 25 | [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) | 227,026 | Python | 否 | Python, 算法 | All Algorithms implemented in Python |
-| 26 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 224,347 | TypeScript | 是 | TypeScript, Next.js, Node.js | Firecrawl is the knowledge infrastructure… |
-| 27 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 220,141 | JavaScript | 否 | JavaScript | Makes your AI agent think like the lazies… |
-| 28 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | 218,667 | Python | 否 | Python | A feature-rich command-line audio/video d… |
-| 29 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 215,685 | TypeScript | 是 | TypeScript, Vue 3, Vue Flow, Pr… | Fair-code workflow automation platform wi… |
-| 30 | [stablyai/orca](https://github.com/stablyai/orca) | 215,479 | TypeScript | 否 | TypeScript | Orca lets you run a fleet of bots with yo… |
-| 31 | [ossu/computer-science](https://github.com/ossu/computer-science) | 214,048 | HTML | 否 | 教程 | 🎓 Path to a free self-taught education in… |
-| 32 | [anthropics/skills](https://github.com/anthropics/skills) | 212,572 | Python | 是 | Python, Claude | Public repository for Agent Skills |
-| 33 | [DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain) | 212,541 | Markdown | 否 | HTML | Free domain registration and practical DN… |
-| 34 | [vuejs/vue](https://github.com/vuejs/vue) | 210,483 | TypeScript | 否 | Vue 2 | This is the repo for Vue 2. For Vue 3, go… |
-| 35 | [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | 204,665 | Batchfile | 否 | Batchfile | Open-source Windows and Office activator … |
-| 36 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | 204,659 | Python | 是 | Python | Python tool for converting files and offi… |
-| 37 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | 202,090 | Go | 否 | Awesome 清单 | A curated list of awesome Go frameworks, … |
-| 38 | [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | 200,357 | C++ | 是 | C, Python | An Open Source Machine Learning Framework… |
-| 39 | [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub) | 198,567 | Python | 否 | Python | :octocat: 分享 GitHub 上有趣、入门级的开源项目。Share in… |
-| 40 | [trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) | 196,800 | JavaScript | 否 | JavaScript, 算法 | 📝 Algorithms and data structures implemen… |
-| 41 | [microsoft/vscode](https://github.com/microsoft/vscode) | 194,753 | TypeScript | 否 | TypeScript, Electron | Visual Studio Code |
-| 42 | [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | 194,054 | Rust | 是 | Rust | An agent-managed museum exhibit, built in… |
-| 43 | [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191,696 | Shell | 否 | Shell, Zsh | 🙃 A delightful, community-driven framewor… |
-| 44 | [ollama/ollama](https://github.com/ollama/ollama) | 191,538 | Go | 是 | Go, CLI, llama.cpp | Get up and running with Inkling, Kimi, GL… |
-| 45 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188,747 | Python | 是 | Python, Next.js, React, FastAPI… | AutoGPT gives you a team of AI experts fo… |
-| 46 | [jackfrued/Python-100-Days](https://github.com/jackfrued/Python-100-Days) | 188,231 | Jupyter Notebook | 否 | Jupyter, Python | Python - 100天从新手到大师 |
-| 47 | [CyC2018/CS-Notes](https://github.com/CyC2018/CS-Notes) | 186,751 | JavaScript | 否 | 面试 | :books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络… |
+| 1 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 571,573 | Markdown | 否 | 教程 | Master programming by recreating your fav… |
+| 2 | [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | 559,647 | 未标注 | 否 | Awesome 清单 | 😎 Awesome lists about all kinds of intere… |
+| 3 | [morluto/rea](https://github.com/morluto/rea) | 512,895 | TypeScript | 否 | TypeScript | Reverse engineer anything, Reimagine ever… |
+| 4 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | 506,694 | Python | 否 | API 清单 | A collective list of free APIs |
+| 5 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460,640 | TypeScript | 否 | React, Node.js | freeCodeCamp.org's open-source codebase a… |
+| 6 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 404,469 | Python | 否 | 书籍 | :books: Freely available programming books |
+| 7 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 396,939 | TypeScript | 是 | TypeScript | The AI that really does things. Any OS. A… |
+| 8 | [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | 381,767 | Python | 否 | 教程 | Learn how to design large-scale systems. … |
+| 9 | [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374,684 | TypeScript | 否 | Next.js, React | Interactive roadmaps, guides and other ed… |
+| 10 | [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) | 366,197 | 未标注 | 否 | 教程 | A complete computer science study plan to… |
+| 11 | [mattpocock/skills](https://github.com/mattpocock/skills) | 358,716 | Shell | 是 | Shell, Claude Code | Skills for Real Engineers. Straight from … |
+| 12 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 350,609 | 未标注 | 否 | Awesome 清单 | A list of Free Software network services … |
+| 13 | [obra/superpowers](https://github.com/obra/superpowers) | 344,622 | Shell | 是 | Shell, Claude Code | An agentic skills framework & software de… |
+| 14 | [vinta/awesome-python](https://github.com/vinta/awesome-python) | 342,942 | Python | 否 | Awesome 清单 | The definitive list that answers "I want … |
+| 15 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 330,523 | JavaScript | 是 | JavaScript, Claude Code, Codex | The agent harness performance optimizatio… |
+| 16 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 301,292 | TypeScript | 否 | TypeScript | DeepSeek Harness: Everything is a Plugin. |
+| 17 | [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 292,481 | Python | 否 | 教程 | Curated list of project-based tutorials |
+| 18 | [996icu/996.ICU](https://github.com/996icu/996.ICU) | 277,183 | 未标注 | 否 | 社会议题 | Repo for counting stars and contributing.… |
+| 19 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 276,734 | Python | 是 | Python | The agent that grows with you |
+| 20 | [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | 269,463 | 未标注 | 否 | 清单 | A collection of inspiring lists, manuals,… |
+| 21 | [torvalds/linux](https://github.com/torvalds/linux) | 258,132 | C | 否 | C, Linux 内核 | Linux kernel source tree |
+| 22 | [react/react](https://github.com/react/react) | 251,675 | JavaScript | 否 | React | The library for web and native user inter… |
+| 23 | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 243,486 | 未标注 | 是 | 未标注, Claude Code | A single CLAUDE.md file to improve Claude… |
+| 24 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 236,970 | Rust | 是 | TypeScript, Node.js | The open source coding agent. |
+| 25 | [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) | 227,045 | Python | 否 | Python, 算法 | All Algorithms implemented in Python |
+| 26 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 224,665 | TypeScript | 是 | TypeScript, Next.js, Node.js | Firecrawl is the knowledge infrastructure… |
+| 27 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 220,650 | JavaScript | 否 | JavaScript | Makes your AI agent think like the lazies… |
+| 28 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | 218,937 | Python | 否 | Python | A feature-rich command-line audio/video d… |
+| 29 | [stablyai/orca](https://github.com/stablyai/orca) | 217,721 | TypeScript | 否 | TypeScript | Orca lets you run a fleet of bots with yo… |
+| 30 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 215,773 | TypeScript | 是 | TypeScript, Vue 3, Vue Flow, Pr… | Fair-code workflow automation platform wi… |
+| 31 | [ossu/computer-science](https://github.com/ossu/computer-science) | 214,068 | HTML | 否 | 教程 | 🎓 Path to a free self-taught education in… |
+| 32 | [anthropics/skills](https://github.com/anthropics/skills) | 212,865 | Python | 是 | Python, Claude | Public repository for Agent Skills |
+| 33 | [DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain) | 212,620 | Markdown | 否 | HTML | Free domain registration and practical DN… |
+| 34 | [vuejs/vue](https://github.com/vuejs/vue) | 210,482 | TypeScript | 否 | Vue 2 | This is the repo for Vue 2. For Vue 3, go… |
+| 35 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | 204,912 | Python | 是 | Python | Python tool for converting files and offi… |
+| 36 | [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | 204,778 | Batchfile | 否 | Batchfile | Open-source Windows and Office activator … |
+| 37 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | 202,308 | Go | 否 | Awesome 清单 | A curated list of awesome Go frameworks, … |
+| 38 | [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | 200,382 | C++ | 是 | C, Python | An Open Source Machine Learning Framework… |
+| 39 | [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub) | 198,862 | Python | 否 | Python | :octocat: 分享 GitHub 上有趣、入门级的开源项目。Share in… |
+| 40 | [trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) | 196,804 | JavaScript | 否 | JavaScript, 算法 | 📝 Algorithms and data structures implemen… |
+| 41 | [microsoft/vscode](https://github.com/microsoft/vscode) | 194,782 | TypeScript | 否 | TypeScript, Electron | Visual Studio Code |
+| 42 | [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | 194,022 | Rust | 是 | Rust | An agent-managed museum exhibit, built in… |
+| 43 | [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191,743 | Shell | 否 | Shell, Zsh | 🙃 A delightful, community-driven framewor… |
+| 44 | [ollama/ollama](https://github.com/ollama/ollama) | 191,651 | Go | 是 | Go, CLI, llama.cpp | Get up and running with Inkling, Kimi, GL… |
+| 45 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188,783 | Python | 是 | Python, Next.js, React, FastAPI… | AutoGPT gives you a team of AI experts fo… |
+| 46 | [jackfrued/Python-100-Days](https://github.com/jackfrued/Python-100-Days) | 188,237 | Jupyter Notebook | 否 | Jupyter, Python | Python - 100天从新手到大师 |
+| 47 | [CyC2018/CS-Notes](https://github.com/CyC2018/CS-Notes) | 186,749 | JavaScript | 否 | 面试 | :books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络… |
 | 48 | [getify/You-Dont-Know-JS](https://github.com/getify/You-Dont-Know-JS) | 184,840 | 未标注 | 否 | 书籍 | A book series (2 published editions) on t… |
-| 49 | [flutter/flutter](https://github.com/flutter/flutter) | 181,858 | Dart | 否 | Dart, Flutter | Flutter makes it easy and fast to build b… |
-| 50 | [f/prompts.chat](https://github.com/f/prompts.chat) | 181,620 | MDX | 是 | HTML, ChatGPT | f.k.a. Awesome ChatGPT Prompts. Share, di… |
-| 51 | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 178,257 | Shell | 是 | Shell | A complete AI agency at your fingertips -… |
-| 52 | [github/gitignore](https://github.com/github/gitignore) | 176,895 | 未标注 | 否 | 模板 | A collection of useful .gitignore templat… |
-| 53 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | 175,683 | JavaScript | 否 | Bootstrap, JavaScript | The most popular HTML, CSS, and JavaScrip… |
-| 54 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 173,149 | Python | 是 | Claude Code, UI/UX, 设计技能 | An AI skill that provides design intellig… |
-| 55 | [huggingface/transformers](https://github.com/huggingface/transformers) | 170,374 | Python | 是 | Python | 🤗 Transformers: the model-definition fram… |
-| 56 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | 167,871 | Rust | 否 | Tauri, TypeScript | A modern GUI client based on Tauri, desig… |
-| 57 | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | 165,527 | Python | 是 | Python, Gradio, FastAPI, 本地文件, … | Stable Diffusion web UI |
-| 58 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 165,306 | Python | 否 | Python | Turn any codebase, with its docs, SQL sch… |
-| 59 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 164,289 | Rust | 是 | Rust, Web, Tauri, Claude, Codex… | A cross-platform desktop All-in-One assis… |
-| 60 | [langgenius/dify](https://github.com/langgenius/dify) | 163,778 | Python | 是 | TypeScript, Next.js, React, Tai… | Build Agentic workflows, RAG pipelines, w… |
-| 61 | [jlevy/the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) | 163,005 | 未标注 | 否 | 清单 | Master the command line, in one page |
-| 62 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | 162,203 | Svelte | 是 | Python, SvelteKit, FastAPI, SQL… | User-friendly AI Interface (Supports Olla… |
-| 63 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | 160,591 | TypeScript | 是 | Python, Claude | Claude Code is an agentic coding tool tha… |
-| 64 | [Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide) | 159,994 | JavaScript | 否 | Java, 面试 | 从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、… |
-| 65 | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | 159,276 | C | 否 | C, Android | Display and control your Android device |
-| 66 | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157,536 | Python | 是 | Python, React, FastAPI, SQLite,… | Langflow is a powerful tool for building … |
-| 67 | [github/spec-kit](https://github.com/github/spec-kit) | 157,113 | Python | 是 | Python | 💫 Toolkit to help you get started with SD… |
-| 68 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | 153,237 | Python | 是 | Python, TypeScript, 自定义节点编辑器, a… | The most powerful and modular diffusion m… |
-| 69 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 151,224 | Python | 是 | Python | The agent engineering platform. |
-| 70 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 150,968 | Python | 否 | Python | 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Genera… |
-| 71 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 149,524 | Python | 是 | Python | 100+ AI Agents, Agent Skills and RAG Apps… |
-| 72 | [airbnb/javascript](https://github.com/airbnb/javascript) | 148,033 | JavaScript | 否 | JavaScript, 风格指南 | JavaScript Style Guide |
-| 73 | [iptv-org/iptv](https://github.com/iptv-org/iptv) | 147,687 | TypeScript | 否 | TypeScript | Collection of publicly available IPTV cha… |
-| 74 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 146,860 | 未标注 | 否 | 未标注 | A collection of DESIGN.md files analysis … |
-| 75 | [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | 146,563 | HTML | 否 | 清单 | A list of SaaS, PaaS and IaaS offerings t… |
-| 76 | [garrytan/gstack](https://github.com/garrytan/gstack) | 145,954 | TypeScript | 是 | TypeScript, Claude Code | Ship agent-written code you can trust: re… |
-| 77 | [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | 145,285 | 未标注 | 是 | 未标注 | FULL Augment Code, Claude Code, Cluely, C… |
-| 78 | [yangshun/tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook) | 144,146 | TypeScript | 否 | React, TypeScript | Curated coding interview preparation mate… |
-| 79 | [vercel/next.js](https://github.com/vercel/next.js) | 144,101 | JavaScript | 否 | Next.js, React, JavaScript | The React Framework |
-| 80 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 143,060 | C | 否 | C++, C# | Microsoft PowerToys is a collection of ut… |
-| 81 | [ytdl-org/youtube-dl](https://github.com/ytdl-org/youtube-dl) | 141,879 | Python | 否 | Python | Command-line program to download videos f… |
-| 82 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 140,880 | C++ | 是 | C, C++, ggml | LLM inference in C/C++ |
-| 83 | [openai/codex](https://github.com/openai/codex) | 140,167 | Rust | 否 | Rust | Coding agent that runs in your terminal |
-| 84 | [golang/go](https://github.com/golang/go) | 138,627 | Go | 否 | Go | The Go programming language |
-| 85 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 138,144 | TypeScript | 否 | React, TypeScript, Canvas | Virtual whiteboard for sketching hand-dra… |
-| 86 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 137,785 | Rust | 否 | Rust, Flutter | An open-source remote desktop application… |
-| 87 | [labuladong/fucking-algorithm](https://github.com/labuladong/fucking-algorithm) | 136,171 | Markdown | 否 | 算法 | Crack LeetCode, not only how, but also wh… |
-| 88 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 136,141 | Python | 否 | Python | VoiceStudio is the open-source, fully-loc… |
-| 89 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 133,940 | JavaScript | 否 | JavaScript | Agent skills that give coding agents tast… |
-| 90 | [krahets/hello-algo](https://github.com/krahets/hello-algo) | 133,616 | Python | 否 | Java, 算法 | 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、En… |
-| 91 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | 131,710 | TypeScript | 否 | React, Radix UI, Tailwind | Composable, accessible components with th… |
-| 92 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 131,345 | Rust | 否 | Rust | The design vocabulary for your coding age… |
-| 93 | [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) | 129,877 | JavaScript | 否 | JavaScript | Coding articles to level up your developm… |
-| 94 | [earendil-works/pi](https://github.com/earendil-works/pi) | 129,859 | TypeScript | 否 | TypeScript | AI agent toolkit: unified LLM API, agent … |
-| 95 | [Hack-with-Github/Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) | 129,293 | 未标注 | 否 | Awesome 清单 | A collection of various awesome lists for… |
-| 96 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 128,916 | Go | 否 | Go | why use many token when few token do tric… |
-| 97 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 127,925 | Go | 否 | Go | Production-Grade Container Scheduling and… |
-| 98 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 127,493 | TypeScript | 否 | Python | TradingAgents: Towards Agentic Finance Re… |
-| 99 | [react/react-native](https://github.com/react/react-native) | 127,245 | C++ | 否 | React Native, C++ | A framework for building native applicati… |
-| 100 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 126,904 | JavaScript | 否 | JavaScript | Production-grade engineering skills for A… |
+| 49 | [flutter/flutter](https://github.com/flutter/flutter) | 181,891 | Dart | 否 | Dart, Flutter | Flutter makes it easy and fast to build b… |
+| 50 | [f/prompts.chat](https://github.com/f/prompts.chat) | 181,681 | MDX | 是 | HTML, ChatGPT | f.k.a. Awesome ChatGPT Prompts. Share, di… |
+| 51 | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 178,449 | Shell | 是 | Shell | A complete AI agency at your fingertips -… |
+| 52 | [github/gitignore](https://github.com/github/gitignore) | 176,905 | 未标注 | 否 | 模板 | A collection of useful .gitignore templat… |
+| 53 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | 175,689 | JavaScript | 否 | Bootstrap, JavaScript | The most popular HTML, CSS, and JavaScrip… |
+| 54 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 173,966 | Python | 是 | Claude Code, UI/UX, 设计技能 | An AI skill that provides design intellig… |
+| 55 | [huggingface/transformers](https://github.com/huggingface/transformers) | 170,428 | Python | 是 | Python | 🤗 Transformers: the model-definition fram… |
+| 56 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | 168,147 | Rust | 否 | Tauri, TypeScript | A modern GUI client based on Tauri, desig… |
+| 57 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 165,653 | Python | 否 | Python | Turn any codebase, with its docs, SQL sch… |
+| 58 | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | 165,535 | Python | 是 | Python, Gradio, FastAPI, 本地文件, … | Stable Diffusion web UI |
+| 59 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 164,505 | Rust | 是 | Rust, Web, Tauri, Claude, Codex… | A cross-platform desktop All-in-One assis… |
+| 60 | [langgenius/dify](https://github.com/langgenius/dify) | 163,847 | Python | 是 | TypeScript, Next.js, React, Tai… | Build Agentic workflows, RAG pipelines, w… |
+| 61 | [jlevy/the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) | 163,012 | 未标注 | 否 | 清单 | Master the command line, in one page |
+| 62 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | 162,280 | Svelte | 是 | Python, SvelteKit, FastAPI, SQL… | User-friendly AI Interface (Supports Olla… |
+| 63 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | 160,717 | TypeScript | 是 | Python, Claude | Claude Code is an agentic coding tool tha… |
+| 64 | [Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide) | 159,998 | JavaScript | 否 | Java, 面试 | 从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、… |
+| 65 | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | 159,377 | C | 否 | C, Android | Display and control your Android device |
+| 66 | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157,558 | Python | 是 | Python, React, FastAPI, SQLite,… | Langflow is a powerful tool for building … |
+| 67 | [github/spec-kit](https://github.com/github/spec-kit) | 157,286 | Python | 是 | Python | 💫 Toolkit to help you get started with SD… |
+| 68 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | 153,456 | Python | 是 | Python, TypeScript, 自定义节点编辑器, a… | The most powerful and modular diffusion m… |
+| 69 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 151,265 | Python | 是 | Python | The agent engineering platform. |
+| 70 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 151,089 | Python | 否 | Python | 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Genera… |
+| 71 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 149,676 | Python | 是 | Python | 100+ AI Agents, Agent Skills and RAG Apps… |
+| 72 | [airbnb/javascript](https://github.com/airbnb/javascript) | 148,032 | JavaScript | 否 | JavaScript, 风格指南 | JavaScript Style Guide |
+| 73 | [iptv-org/iptv](https://github.com/iptv-org/iptv) | 147,812 | TypeScript | 否 | TypeScript | Collection of publicly available IPTV cha… |
+| 74 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 147,357 | 未标注 | 否 | 未标注 | A collection of DESIGN.md files analysis … |
+| 75 | [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | 146,626 | HTML | 否 | 清单 | A list of SaaS, PaaS and IaaS offerings t… |
+| 76 | [garrytan/gstack](https://github.com/garrytan/gstack) | 146,098 | TypeScript | 是 | TypeScript, Claude Code | Ship agent-written code you can trust: re… |
+| 77 | [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | 145,289 | 未标注 | 是 | 未标注 | FULL Augment Code, Claude Code, Cluely, C… |
+| 78 | [yangshun/tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook) | 144,171 | TypeScript | 否 | React, TypeScript | Curated coding interview preparation mate… |
+| 79 | [vercel/next.js](https://github.com/vercel/next.js) | 144,132 | JavaScript | 否 | Next.js, React, JavaScript | The React Framework |
+| 80 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 143,119 | C | 否 | C++, C# | Microsoft PowerToys is a collection of ut… |
+| 81 | [ytdl-org/youtube-dl](https://github.com/ytdl-org/youtube-dl) | 141,889 | Python | 否 | Python | Command-line program to download videos f… |
+| 82 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 141,000 | C++ | 是 | C, C++, ggml | LLM inference in C/C++ |
+| 83 | [openai/codex](https://github.com/openai/codex) | 140,324 | Rust | 否 | Rust | Coding agent that runs in your terminal |
+| 84 | [golang/go](https://github.com/golang/go) | 138,671 | Go | 否 | Go | The Go programming language |
+| 85 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 138,217 | TypeScript | 否 | React, TypeScript, Canvas | Virtual whiteboard for sketching hand-dra… |
+| 86 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 137,993 | Rust | 否 | Rust, Flutter | An open-source remote desktop application… |
+| 87 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 136,632 | Python | 否 | Python | VoiceStudio is the open-source, fully-loc… |
+| 88 | [labuladong/fucking-algorithm](https://github.com/labuladong/fucking-algorithm) | 136,168 | Markdown | 否 | 算法 | Crack LeetCode, not only how, but also wh… |
+| 89 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 134,300 | JavaScript | 否 | JavaScript | Agent skills that give coding agents tast… |
+| 90 | [krahets/hello-algo](https://github.com/krahets/hello-algo) | 133,624 | Python | 否 | Java, 算法 | 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、En… |
+| 91 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | 131,803 | TypeScript | 否 | React, Radix UI, Tailwind | Composable, accessible components with th… |
+| 92 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 131,791 | Rust | 否 | Rust | The design vocabulary for your coding age… |
+| 93 | [earendil-works/pi](https://github.com/earendil-works/pi) | 130,045 | TypeScript | 否 | TypeScript | AI agent toolkit: unified LLM API, agent … |
+| 94 | [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) | 129,886 | JavaScript | 否 | JavaScript | Coding articles to level up your developm… |
+| 95 | [Hack-with-Github/Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) | 129,395 | 未标注 | 否 | Awesome 清单 | A collection of various awesome lists for… |
+| 96 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 129,071 | Go | 否 | Go | why use many token when few token do tric… |
+| 97 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 127,944 | Go | 否 | Go | Production-Grade Container Scheduling and… |
+| 98 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 127,593 | TypeScript | 否 | Python | TradingAgents: Towards Agentic Finance Re… |
+| 99 | [react/react-native](https://github.com/react/react-native) | 127,252 | C++ | 否 | React Native, C++ | A framework for building native applicati… |
+| 100 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 127,142 | Python | 否 | Python | Give your AI agent eyes to see the entire… |
 
 </details>
 
 ### 本次更新变化
 
-- 本次 Top-100 名单无新进入或移出。
+- **新进入 Top-100**：[`Panniantong/Agent-Reach`](https://github.com/Panniantong/Agent-Reach)
+- **移出 Top-100**：[`addyosmani/agent-skills`](https://github.com/addyosmani/agent-skills)
 
 ---
 
 ## 🔥 Trending 今日热榜产品分析
 
-> 来源：https://github.com/trending （全语言 daily）｜采集：2026-12-28 ｜ 数据：[`data/trending-daily.csv`](data/trending-daily.csv) · 完整分析：[`reports/trending-analysis.md`](reports/trending-analysis.md)
+> 来源：https://github.com/trending （全语言 daily）｜采集：2026-12-29 ｜ 数据：[`data/trending-daily.csv`](data/trending-daily.csv) · 完整分析：[`reports/trending-analysis.md`](reports/trending-analysis.md)
 
 | 项目 | ⭐ Stars | 今日 ⭐ | 主语言 | AI 相关 | 框架 tags | 简介 |
 | :--- | ---: | ---: | :--- | :---: | :--- | :--- |
-| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 20,978 | +1,578 | Python | 是 | Python, aggregator, feishu-bot, l… | 📡 Your own AI-powered news radar. Gener… |
-| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 8,927 | +770 | Python | 是 | Python, agent-skills, antigravity… | Agent skills that turn a request into 2… |
-| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 126,613 | +1,925 | Python | 是 | Python, agent-infrastructure, ai-… | Give your AI agent eyes to see the enti… |
-| [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | 8,014 | +679 | Python | 是 | Python, agent-skill, agent-skills… | Claude skills for LinkedIn. 12 Claude C… |
-| [google/or-tools](https://github.com/google/or-tools) | 15,937 | +645 | C++ | 否 | C++, combinatorial-optimization, … | Google's Operations Research tools: |
-| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 87,130 | +962 | Python | 是 | Python, ai4science, document-anal… | Transforms complex documents like PDFs … |
-| [google-gemini/demolab](https://github.com/google-gemini/demolab) | 11,281 | +505 | JavaScript | 是 | JavaScript | Skills, prompts, and scripts used to bu… |
-| [openai/whisper](https://github.com/openai/whisper) | 116,267 | +249 | Python | 是 | Python | Robust Speech Recognition via Large-Sca… |
-| [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | 1,129 | +227 | Python | 是 | Python, ai-agent, anti-detect-bro… | Open-source anti-detect fingerprint bro… |
-| [HeyPuter/everything](https://github.com/HeyPuter/everything) | 14,372 | +1,465 | JavaScript | 否 | JavaScript, adobe, cad, microsoft… | We're rebuilding and open-sourcing the … |
-| [agegr/pi-web](https://github.com/agegr/pi-web) | 9,508 | +196 | TypeScript | 是 | TypeScript | Web UI for the pi coding agent |
-| [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | 1,695 | +46 | TypeScript | 是 | TypeScript, android, android-auto… | Bring agents to mobile. Deploy real iPh… |
-| [NVIDIA/warp](https://github.com/NVIDIA/warp) | 8,060 | +208 | Python | 是 | Python, cuda, differentiable-prog… | A Python framework for GPU-accelerated … |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 10,664 | +1,490 | Python | 是 | Python, agent-skills, antigravity… | Agent skills that turn a request into 2… |
+| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 22,618 | +1,851 | Python | 是 | Python, aggregator, feishu-bot, l… | 📡 Your personal AI news radar. Less noi… |
+| [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | 3,464 | +873 | Rust | 是 | Rust | Open source WeChat client alternative f… |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 28,148 | +1,547 | Python | 是 | Python, agent, ai, ai-penetration… | Autonomous Hacking Agent for Red Team |
+| [NVIDIA/warp](https://github.com/NVIDIA/warp) | 8,671 | +680 | Python | 是 | Python, cuda, differentiable-prog… | A Python framework for GPU-accelerated … |
+| [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | 2,569 | +922 | TypeScript | 是 | TypeScript, android, android-auto… | Bring agents to mobile. Deploy real iPh… |
+| [google/or-tools](https://github.com/google/or-tools) | 16,512 | +604 | C++ | 否 | C++, combinatorial-optimization, … | Google's Operations Research tools: |
+| [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | 1,671 | +532 | Python | 是 | Python, ai-agent, anti-detect-bro… | Open-source anti-detect fingerprint bro… |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 128,580 | +2,228 | Python | 是 | Python, agent-infrastructure, ai-… | Give your AI agent eyes to see the enti… |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 88,277 | +1,076 | Python | 是 | Python, ai4science, document-anal… | Transforms complex documents like PDFs … |
+| [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | 8,900 | +911 | Python | 是 | Python, agent-skill, agent-skills… | Claude skills for LinkedIn. 12 Claude C… |
 
-**产品分析**：今日热榜共 **13** 个项目，其中 AI 相关 **11 个（85%）**。新热点集中在：AI Agent 工程教程、代码知识图谱/MCP、异构 LLM 推理、Voice AI、Coding Agent、Computer Use 与 GenBI。
+**产品分析**：今日热榜共 **11** 个项目，其中 AI 相关 **10 个（91%）**。新热点集中在：AI Agent 工程教程、代码知识图谱/MCP、异构 LLM 推理、Voice AI、Coding Agent、Computer Use 与 GenBI。
 
 ---
 
@@ -234,14 +233,14 @@
 
 ---
 
-## 📋 全部项目元数据（136 个）
+## 📋 全部项目元数据（134 个）
 
-> 以 `full_name` 为主键 **upsert（更新或插入）** 合并三个来源：`projects.csv`(curated) + `top-100-stars.csv` + `trending-daily.csv` → 共 **136 个**，其中 AI 相关 66 个、Top-100 项目 100 个、今日 Trending 项目 13 个。
+> 以 `full_name` 为主键 **upsert（更新或插入）** 合并三个来源：`projects.csv`(curated) + `top-100-stars.csv` + `trending-daily.csv` → 共 **134 个**，其中 AI 相关 66 个、Top-100 项目 100 个、今日 Trending 项目 11 个。
 > 生成脚本：`python3 scripts/refresh_sources.py && python3 scripts/upsert_metadata.py && python3 scripts/generate_reports.py`（幂等，保留人工技术栈字段）。
 > 每个项目一张完整元数据卡片见 [`reports/all-projects-metadata.md`](reports/all-projects-metadata.md)；Top-100 单独的完整卡片见 [`reports/top-100-metadata.md`](reports/top-100-metadata.md)。
 
 <details>
-<summary><b>📎 展开查看 56 个 AI 项目完整元数据宽表（含前后端/数据库/LLM，按 Star 降序）｜全部 136 个见 reports/all-projects-metadata.md</b></summary>
+<summary><b>📎 展开查看 56 个 AI 项目完整元数据宽表（含前后端/数据库/LLM，按 Star 降序）｜全部 134 个见 reports/all-projects-metadata.md</b></summary>
 
 | # | 项目 | ⭐ | 榜号 | 平台 | 主语言 | 前端 | 后端 | 数据库 | LLM | License | 技术栈 tags | 来源 |
 | :---: | :--- | ---: | :---: | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :---: |
@@ -323,29 +322,29 @@ ai-vibe-pick/
 │   ├── top-100-stars.csv           # Top-100 结构化(含 category/ai_related/tags)
 │   ├── projects.csv                # 36 个 AI 项目技术选型
 │   ├── merged-ai-projects.csv      # 合并去重 56 个(含 tags/source/rank_top100)
-│   ├── trending-daily.csv         # Trending 今日热榜(13 个,含 ai_related/tags)
-│   └── projects-metadata.csv      # ✅ 规范化元数据存储(136 个,upsert 生成)
+│   ├── trending-daily.csv         # Trending 今日热榜(11 个,含 ai_related/tags)
+│   └── projects-metadata.csv      # ✅ 规范化元数据存储(134 个,upsert 生成)
 └── reports/
     ├── summary.md                 # 36 个 AI 项目技术选型统计
     ├── merged-ai-projects.md      # 合并 56 个总表(含 tags 列)
     ├── trending-analysis.md       # Trending 今日热榜产品分析
     ├── top-100-metadata.md        # Top-100 完整元数据卡片(100 张)
-    └── all-projects-metadata.md   # 全部 136 个项目元数据卡片
+    └── all-projects-metadata.md   # 全部 134 个项目元数据卡片
 ```
 
 ## 📦 数据文件
 
 | 文件 | 说明 |
 | :--- | :--- |
-| [`data/projects-metadata.csv`](data/projects-metadata.csv) | ✅ **规范化元数据存储 136 个**，24 字段，upsert 生成（含 `tags`/`ai_related`/`rank_top100`/`trending_today`/`sources`） |
+| [`data/projects-metadata.csv`](data/projects-metadata.csv) | ✅ **规范化元数据存储 134 个**，24 字段，upsert 生成（含 `tags`/`ai_related`/`rank_top100`/`trending_today`/`sources`） |
 | [`scripts/refresh_sources.py`](scripts/refresh_sources.py) | 刷新 Top-100 / Trending / curated GitHub 易变字段，保留人工分类与技术栈 |
 | [`scripts/upsert_metadata.py`](scripts/upsert_metadata.py) | upsert 三来源为 `projects-metadata.csv`（按 `full_name` 去重） |
 | [`scripts/generate_reports.py`](scripts/generate_reports.py) | 根据数据重建 README 动态章节和元数据/Trending 报告 |
 | [`.claude/skills/tech-selection/SKILL.md`](.claude/skills/tech-selection/SKILL.md) | 🧭 **AI 技术选型 Skill**：按项目描述 + 数据推荐栈 |
-| [`reports/all-projects-metadata.md`](reports/all-projects-metadata.md) | **136 个项目完整元数据卡片**，每项一张 |
+| [`reports/all-projects-metadata.md`](reports/all-projects-metadata.md) | **134 个项目完整元数据卡片**，每项一张 |
 | [`reports/top-100-metadata.md`](reports/top-100-metadata.md) | Top-100 完整元数据卡片（100 张） |
 | [`reports/merged-ai-projects.md`](reports/merged-ai-projects.md) | 合并 56 个总表（含技术栈 tags 列） |
-| [`data/trending-daily.csv`](data/trending-daily.csv) | Trending 今日热榜 13 个（今日新增/总 star/语言/AI相关/tags） |
+| [`data/trending-daily.csv`](data/trending-daily.csv) | Trending 今日热榜 11 个（今日新增/总 star/语言/AI相关/tags） |
 | [`reports/trending-analysis.md`](reports/trending-analysis.md) | Trending 产品分析（AI 浓度/Skills 生态/垂直 Agent） |
 | [`reports/summary.md`](reports/summary.md) | 36 个 AI 项目选型统计 + 分布图表 + 选型建议 |
 | [`data/top-100-stars.csv`](data/top-100-stars.csv) | 全站历史总榜 Top-100（rank/stars/forks/language/category/ai_related/tags） |
@@ -384,5 +383,5 @@ ai-vibe-pick/
 1. 拉取 GitHub API（star/语言/协议/描述）与 Trending 页面 HTML
 2. 各来源打 `tags` 与 `ai_related` 标注
 3. **upsert**：`python3 scripts/upsert_metadata.py` 以 `full_name` 为主键把三来源（projects/top-100/trending）更新或插入到 `data/projects-metadata.csv`（llama.cpp 别名处理；幂等不清空已有字段）
-4. 在 `reports/` 输出统计报告与全量元数据卡片（136 + 100）
+4. 在 `reports/` 输出统计报告与全量元数据卡片（134 + 100）
 5. README GitHub 风格展示（徽章 / TOC / 折叠 / 对齐表格 / Skill 使用入口）

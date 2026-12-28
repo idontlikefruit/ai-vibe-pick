@@ -1,22 +1,20 @@
 # GitHub Trending 今日热榜产品分析
 
-> 采集：2026-12-28 ｜ 项目：13 ｜ AI 相关：11（85%）
+> 采集：2026-12-29 ｜ 项目：11 ｜ AI 相关：10（91%）
 
 | # | 项目 | 今日⭐ | 总⭐ | 语言 | AI | tags |
 | :--: | :--- | ---: | ---: | :--- | :--: | :--- |
-| 1 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | +1,578 | 20,978 | Python | 是 | Python, aggregator, feishu-bot, llm, mcp |
-| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | +770 | 8,927 | Python | 是 | Python, agent-skills, antigravity, claude-code, codex |
-| 3 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | +1,925 | 126,613 | Python | 是 | Python, agent-infrastructure, ai-agent, ai-search, automation |
-| 4 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | +679 | 8,014 | Python | 是 | Python, agent-skill, agent-skills, ai-agents, ai-content |
-| 5 | [google/or-tools](https://github.com/google/or-tools) | +645 | 15,937 | C++ | 否 | C++, combinatorial-optimization, linear-programming, operations-research, optimization |
-| 6 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | +962 | 87,130 | Python | 是 | Python, ai4science, document-analysis, docx, extract-data |
-| 7 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | +505 | 11,281 | JavaScript | 是 | JavaScript |
-| 8 | [openai/whisper](https://github.com/openai/whisper) | +249 | 116,267 | Python | 是 | Python |
-| 9 | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | +227 | 1,129 | Python | 是 | Python, ai-agent, anti-detect-browser, browser-automation, claude-code |
-| 10 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | +1,465 | 14,372 | JavaScript | 否 | JavaScript, adobe, cad, microsoft, office |
-| 11 | [agegr/pi-web](https://github.com/agegr/pi-web) | +196 | 9,508 | TypeScript | 是 | TypeScript |
-| 12 | [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | +46 | 1,695 | TypeScript | 是 | TypeScript, android, android-automation, blood, herdr-layout |
-| 13 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | +208 | 8,060 | Python | 是 | Python, cuda, differentiable-programming, gpu, gpu-acceleration |
+| 1 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | +1,490 | 10,664 | Python | 是 | Python, agent-skills, antigravity, claude-code, codex |
+| 2 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | +1,851 | 22,618 | Python | 是 | Python, aggregator, feishu-bot, llm, mcp |
+| 3 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | +873 | 3,464 | Rust | 是 | Rust |
+| 4 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | +1,547 | 28,148 | Python | 是 | Python, agent, ai, ai-penetration-testing, aof |
+| 5 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | +680 | 8,671 | Python | 是 | Python, cuda, differentiable-programming, gpu, gpu-acceleration |
+| 6 | [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | +922 | 2,569 | TypeScript | 是 | TypeScript, android, android-automation, blood, herdr-layout |
+| 7 | [google/or-tools](https://github.com/google/or-tools) | +604 | 16,512 | C++ | 否 | C++, combinatorial-optimization, linear-programming, operations-research, optimization |
+| 8 | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | +532 | 1,671 | Python | 是 | Python, ai-agent, anti-detect-browser, browser-automation, claude-code |
+| 9 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | +2,228 | 128,580 | Python | 是 | Python, agent-infrastructure, ai-agent, ai-search, automation |
+| 10 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | +1,076 | 88,277 | Python | 是 | Python, ai4science, document-analysis, docx, extract-data |
+| 11 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | +911 | 8,900 | Python | 是 | Python, agent-skill, agent-skills, ai-agents, ai-content |
 
 ## 新热点
 
